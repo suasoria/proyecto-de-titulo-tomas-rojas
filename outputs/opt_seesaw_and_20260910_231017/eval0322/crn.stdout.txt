@@ -1,0 +1,42 @@
+
+FrontEndObject::notavail: A front end is not available; certain operations require a front end.
+
+unicodeCharacters::missing: It appears that the file 'UnicodeCharacters.tr' has not been included in your installation of Mathematica. The file 'UnicodeCharacters.tr' is necessary for Notation to determine the precedences of characters. Unfortunately Notation will not run without this file. This sometimes occurs in installations inside WRI.
+
+StringToStream::string: String expected at position 1 in StringToStream[$Failed].
+
+Close::stream: $Failed is not a string, SocketObject, InputStream[ ] or OutputStream[ ].
+
+Options::optnf: InputAliases is not a known option for Null.
+
+Part::partw: Part 1 of {} does not exist.
+
+SetOptions::optnf: InputAliases is not a known option for Null.
+
+Options::optnf: InputAliases is not a known option for Null.
+
+Part::partw: Part 1 of {} does not exist.
+
+Join::heads: Heads Part and List at positions 1 and 2 are expected to be the same.
+
+Part::pkspec1: The expression {notation -> RowBox[{Notation, [, RowBox[{TemplateBox[{[*]}, NotationTemplateTag],  , <==>,  , TemplateBox[{[ ]}, NotationTemplateTag]}], ]}], notation> -> RowBox[{Notation, [, RowBox[{TemplateBox[{[*]}, NotationTemplateTag],  , ==>,  , TemplateBox[{[ ]}, NotationTemplateTag]}], ]}], notation< -> RowBox[{Notation, [, RowBox[{TemplateBox[{[*]}, NotationTemplateTag],  , <==,  , TemplateBox[{[ ]}, NotationTemplateTag]}], ]}], symb -> RowBox[{Symbolize, [, TemplateBox[{[*]}, NotationTemplateTag], ]}], infixnotation -> RowBox[{InfixNotation, [, RowBox[{TemplateBox[{[*]}, NotationTemplateTag], ,, [ ]}], ]}], addia -> RowBox[{AddInputAlias, [, RowBox[{"[*]", ->, TemplateBox[{[ ]}, NotationTemplateTag]}], ]}], pattwraper -> TemplateBox[{[*]}, NotationPatternTag], madeboxeswraper -> TemplateBox[{[*]}, NotationMadeBoxesTag]} cannot be used as a part specification.
+
+SetOptions::optnf: InputAliases is not a known option for Null.
+
+FrontEndObject::notavail: A front end is not available; certain operations require a front end.
+
+FrontEndObject::notavail: A front end is not available; certain operations require a front end.
+
+General::stop: Further output of FrontEndObject::notavail will be suppressed during this calculation.
+
+Notation::brepbxs: Cannot parse the internal representation 'ParsedBoxWrapper[RowBox[{rxn, [, RowBox[{r_, ,, p_, ,, k_}], ]}]]' occurring in Notation[ParsedBoxWrapper[RowBox[{r_,  , OverscriptBox[->, RowBox[{ , k_,  }]],  , p_,  }]] <==> ParsedBoxWrapper[RowBox[{rxn, [, RowBox[{r_, ,, p_, ,, k_}], ]}]]]
+
+Notation::brepbxs: Cannot parse the internal representation 'ParsedBoxWrapper[RowBox[{revrxn, [, RowBox[{r_, ,, p_, ,, k1_, ,, k2_}], ]}]]' occurring in Notation[ParsedBoxWrapper[RowBox[{r_,  , UnderoverscriptBox[\[RightArrowLeftArrow], k2_, k1_],  , p_,  }]] <==> ParsedBoxWrapper[RowBox[{revrxn, [, RowBox[{r_, ,, p_, ,, k1_, ,, k2_}], ]}]]]
+
+AddInputAlias::badnb: The second argument of AddInputAlias[ParsedBoxWrapper[RowBox[{[ ],  , OverscriptBox[->, RowBox[{ , [ ],  }]],  , [ ],  }]], rxn] is not a notebook object.
+
+AddInputAlias::badnb: The second argument of AddInputAlias[ParsedBoxWrapper[RowBox[{[ ],  , UnderoverscriptBox[\[RightArrowLeftArrow], [ ], [ ]],  , [ ],  }]], revrxn] is not a notebook object.
+FINAL	yout_00	9.06093006757043*^-7
+FINAL	yout_01	4.0164569724087355*^-6
+FINAL	yout_10	4.016456988719006*^-6
+FINAL	yout_11	6.431882427047952*^-6

@@ -1,0 +1,306 @@
+{
+  "timestamp": "20261201_182103",
+  "mode": "estimate",
+  "settings": {
+    "engine": "Multistrand",
+    "version": "2.2",
+    "parameters": "dna04-nupack3",
+    "ensemble": "some-nupack3",
+    "mode": "first_step_leak",
+    "rate_model": "DNA23Arrhenius",
+    "trials": 10000,
+    "seed": 12345,
+    "simulation_time": 1.0,
+    "temperature_c": 20.0,
+    "sodium": 0.05,
+    "magnesium": 0.0125,
+    "dangles": "some",
+    "join_concentration": 5e-08,
+    "bootstrap_n": 1000,
+    "boltzmann": true,
+    "rate_model_reference_c": null,
+    "reproducibility": "statistical only: Boltzmann start states come from NUPACK's sample(), which 4.0.2 cannot seed, so repeats vary within the confidence interval",
+    "warnings": []
+  },
+  "route": {
+    "name": "fuel_gate_X23",
+    "kind": "fuel-gate",
+    "node": "X23",
+    "bound_right": "X48",
+    "invader_right": "F",
+    "gate_species": "gateLU1",
+    "invader_species": "signalU2"
+  },
+  "proxy": {
+    "engine": "NUPACK",
+    "version": "4.0.2.1",
+    "parameters": "dna04-nupack3",
+    "ensemble": "some-nupack3",
+    "temperature_c": 20.0,
+    "sodium_M": 0.05,
+    "magnesium_M": 0.0125,
+    "sodium_note": "0.05 M is NUPACK's lower limit, not a measured value",
+    "association_units": "mole fraction (NUPACK native)",
+    "prob_unpaired": {
+      "method": "adaptive suboptimal enumeration, midpoint of strict bounds",
+      "tolerance": 0.005,
+      "gap_start": 5.0,
+      "gap_step": 1.0,
+      "gap_max": 12.0,
+      "max_width_seen": 0.002153356043049781,
+      "unconverged": 0
+    }
+  },
+  "run_dirs": [
+    "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261113_124539",
+    "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_121724",
+    "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_124449",
+    "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_131355",
+    "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_132218",
+    "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_133055",
+    "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_133922",
+    "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_134759",
+    "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_143814",
+    "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_144059",
+    "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_144232",
+    "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_145211",
+    "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_145527",
+    "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_145833"
+  ],
+  "rows": [
+    {
+      "label": "00_reference",
+      "role": "reference",
+      "source": "published",
+      "proxy_leak_ratio": 1.0,
+      "proxy_k_leak": {
+        "fuel_gate_X23": 1e-09
+      },
+      "kinetic_k1_per_M_s": 1e-36,
+      "ci95": [
+        null,
+        null
+      ],
+      "successes": 0,
+      "trials": 10000,
+      "upper_bound_per_M_s": 36038.258129074304,
+      "budget": {
+        "probe_successes": 0,
+        "probe_trials": 10000,
+        "target_successes": 25,
+        "success_rate_upper_95": 0.0003,
+        "trials_needed_at_least": 83333,
+        "note": "no success in the probe: the rate per collision is below about 0.0003, and a usable estimate needs at least 83,333 trials -- possibly far more. Decide the budget before launching, not after."
+      },
+      "seconds": 178.688
+    },
+    {
+      "label": "01_best",
+      "role": "best",
+      "source": "leak_seesaw_and_20261201_133922/discover#389",
+      "proxy_leak_ratio": 0.059933,
+      "proxy_k_leak": {
+        "fuel_gate_X23": 2.28328e-10
+      },
+      "kinetic_k1_per_M_s": 1e-36,
+      "ci95": [
+        null,
+        null
+      ],
+      "successes": 0,
+      "trials": 10000,
+      "upper_bound_per_M_s": 19707.242640220833,
+      "budget": {
+        "probe_successes": 0,
+        "probe_trials": 10000,
+        "target_successes": 25,
+        "success_rate_upper_95": 0.0003,
+        "trials_needed_at_least": 83333,
+        "note": "no success in the probe: the rate per collision is below about 0.0003, and a usable estimate needs at least 83,333 trials -- possibly far more. Decide the budget before launching, not after."
+      },
+      "seconds": 329.14
+    },
+    {
+      "label": "02_best",
+      "role": "best",
+      "source": "leak_seesaw_and_20261201_133055/discover#397",
+      "proxy_leak_ratio": 0.067624,
+      "proxy_k_leak": {
+        "fuel_gate_X23": 2.50783e-10
+      },
+      "kinetic_k1_per_M_s": 1e-36,
+      "ci95": [
+        null,
+        null
+      ],
+      "successes": 0,
+      "trials": 10000,
+      "upper_bound_per_M_s": 34358.39117512516,
+      "budget": {
+        "probe_successes": 0,
+        "probe_trials": 10000,
+        "target_successes": 25,
+        "success_rate_upper_95": 0.0003,
+        "trials_needed_at_least": 83333,
+        "note": "no success in the probe: the rate per collision is below about 0.0003, and a usable estimate needs at least 83,333 trials -- possibly far more. Decide the budget before launching, not after."
+      },
+      "seconds": 185.595
+    },
+    {
+      "label": "03_best",
+      "role": "best",
+      "source": "leak_seesaw_and_20261201_132218/improve#384",
+      "proxy_leak_ratio": 0.074462,
+      "proxy_k_leak": {
+        "fuel_gate_X23": 2.56583e-10
+      },
+      "kinetic_k1_per_M_s": 1e-36,
+      "ci95": [
+        null,
+        null
+      ],
+      "successes": 0,
+      "trials": 10000,
+      "upper_bound_per_M_s": 29779.71609448889,
+      "budget": {
+        "probe_successes": 0,
+        "probe_trials": 10000,
+        "target_successes": 25,
+        "success_rate_upper_95": 0.0003,
+        "trials_needed_at_least": 83333,
+        "note": "no success in the probe: the rate per collision is below about 0.0003, and a usable estimate needs at least 83,333 trials -- possibly far more. Decide the budget before launching, not after."
+      },
+      "seconds": 187.223
+    },
+    {
+      "label": "04_best",
+      "role": "best",
+      "source": "leak_seesaw_and_20261201_131355/discover#349",
+      "proxy_leak_ratio": 0.075256,
+      "proxy_k_leak": {
+        "fuel_gate_X23": 2.63756e-10
+      },
+      "kinetic_k1_per_M_s": 1e-36,
+      "ci95": [
+        null,
+        null
+      ],
+      "successes": 0,
+      "trials": 10000,
+      "upper_bound_per_M_s": 27304.571008495932,
+      "budget": {
+        "probe_successes": 0,
+        "probe_trials": 10000,
+        "target_successes": 25,
+        "success_rate_upper_95": 0.0003,
+        "trials_needed_at_least": 83333,
+        "note": "no success in the probe: the rate per collision is below about 0.0003, and a usable estimate needs at least 83,333 trials -- possibly far more. Decide the budget before launching, not after."
+      },
+      "seconds": 182.563
+    },
+    {
+      "label": "05_best",
+      "role": "best",
+      "source": "leak_seesaw_and_20261201_134759/improve#368",
+      "proxy_leak_ratio": 0.087797,
+      "proxy_k_leak": {
+        "fuel_gate_X23": 2.49334e-10
+      },
+      "kinetic_k1_per_M_s": 1e-36,
+      "ci95": [
+        null,
+        null
+      ],
+      "successes": 0,
+      "trials": 10000,
+      "upper_bound_per_M_s": 27092.184895356993,
+      "budget": {
+        "probe_successes": 0,
+        "probe_trials": 10000,
+        "target_successes": 25,
+        "success_rate_upper_95": 0.0003,
+        "trials_needed_at_least": 83333,
+        "note": "no success in the probe: the rate per collision is below about 0.0003, and a usable estimate needs at least 83,333 trials -- possibly far more. Decide the budget before launching, not after."
+      },
+      "seconds": 179.308
+    },
+    {
+      "label": "06_control",
+      "role": "control",
+      "source": "leak_seesaw_and_20261201_131355/improve#331",
+      "proxy_leak_ratio": 0.2046,
+      "proxy_k_leak": {
+        "fuel_gate_X23": 2.78727e-10
+      },
+      "kinetic_k1_per_M_s": 1e-36,
+      "ci95": [
+        null,
+        null
+      ],
+      "successes": 0,
+      "trials": 10000,
+      "upper_bound_per_M_s": 28296.805338715483,
+      "budget": {
+        "probe_successes": 0,
+        "probe_trials": 10000,
+        "target_successes": 25,
+        "success_rate_upper_95": 0.0003,
+        "trials_needed_at_least": 83333,
+        "note": "no success in the probe: the rate per collision is below about 0.0003, and a usable estimate needs at least 83,333 trials -- possibly far more. Decide the budget before launching, not after."
+      },
+      "seconds": 179.422
+    },
+    {
+      "label": "07_control",
+      "role": "control",
+      "source": "leak_seesaw_and_20261201_131355/improve#253",
+      "proxy_leak_ratio": 0.20455,
+      "proxy_k_leak": {
+        "fuel_gate_X23": 2.89896e-10
+      },
+      "kinetic_k1_per_M_s": 1e-36,
+      "ci95": [
+        null,
+        null
+      ],
+      "successes": 0,
+      "trials": 10000,
+      "upper_bound_per_M_s": 25055.446874994803,
+      "budget": {
+        "probe_successes": 0,
+        "probe_trials": 10000,
+        "target_successes": 25,
+        "success_rate_upper_95": 0.0003,
+        "trials_needed_at_least": 83333,
+        "note": "no success in the probe: the rate per collision is below about 0.0003, and a usable estimate needs at least 83,333 trials -- possibly far more. Decide the budget before launching, not after."
+      },
+      "seconds": 178.87
+    },
+    {
+      "label": "08_control",
+      "role": "control",
+      "source": "leak_seesaw_and_20261201_133922/improve#148",
+      "proxy_leak_ratio": 0.20467,
+      "proxy_k_leak": {
+        "fuel_gate_X23": 2.65527e-10
+      },
+      "kinetic_k1_per_M_s": 1e-36,
+      "ci95": [
+        null,
+        null
+      ],
+      "successes": 0,
+      "trials": 10000,
+      "upper_bound_per_M_s": 25043.917099493392,
+      "budget": {
+        "probe_successes": 0,
+        "probe_trials": 10000,
+        "target_successes": 25,
+        "success_rate_upper_95": 0.0003,
+        "trials_needed_at_least": 83333,
+        "note": "no success in the probe: the rate per collision is below about 0.0003, and a usable estimate needs at least 83,333 trials -- possibly far more. Decide the budget before launching, not after."
+      },
+      "seconds": 180.444
+    }
+  ]
+}

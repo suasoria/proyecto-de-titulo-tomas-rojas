@@ -1,0 +1,7 @@
+Loading file: C:\Users\Tom\Documents\ClaudeAccesible\outputs\and_20260910_221612\dsd.dna
+Commit number 2d47020
+C:\Users\Tom\Documents\ClaudeAccesible\outputs\and_20260910_221612\azure.xml not found, run-on-Azure disabled
+Loading file: C:\Users\Tom\Documents\ClaudeAccesible\outputs\and_20260910_221612\dsd.dna
+Simulating...
+Completed: 0.622000 seconds
+---------------------------------

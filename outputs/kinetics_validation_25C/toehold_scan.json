@@ -1,0 +1,132 @@
+{
+  "rows": [
+    {
+      "toehold_nt": 0,
+      "toehold": "",
+      "k1_per_M_s": 1e-36,
+      "ci95": [
+        null,
+        null
+      ],
+      "forward": 0,
+      "total": 2000,
+      "upper_bound_per_M_s": 12274.428423852489,
+      "seconds": 38.307
+    },
+    {
+      "toehold_nt": 1,
+      "toehold": "T",
+      "k1_per_M_s": 1e-36,
+      "ci95": [
+        null,
+        null
+      ],
+      "forward": 0,
+      "total": 2000,
+      "upper_bound_per_M_s": 13871.969696734759,
+      "seconds": 37.387
+    },
+    {
+      "toehold_nt": 2,
+      "toehold": "TC",
+      "k1_per_M_s": 24035.14149,
+      "ci95": [
+        1e-36,
+        62491.367874
+      ],
+      "forward": 2,
+      "total": 2000,
+      "upper_bound_per_M_s": null,
+      "seconds": 39.127
+    },
+    {
+      "toehold_nt": 3,
+      "toehold": "TCT",
+      "k1_per_M_s": 98143.4944175,
+      "ci95": [
+        44465.011756500004,
+        165441.89058950002
+      ],
+      "forward": 11,
+      "total": 2000,
+      "upper_bound_per_M_s": null,
+      "seconds": 38.226
+    },
+    {
+      "toehold_nt": 4,
+      "toehold": "TCTC",
+      "k1_per_M_s": 398582.76304249995,
+      "ci95": [
+        251167.22857050004,
+        555211.7684189999
+      ],
+      "forward": 32,
+      "total": 2000,
+      "upper_bound_per_M_s": null,
+      "seconds": 40.398
+    },
+    {
+      "toehold_nt": 5,
+      "toehold": "TCTCC",
+      "k1_per_M_s": 2033773.5557455018,
+      "ci95": [
+        1683661.6613745007,
+        2410324.1057554996
+      ],
+      "forward": 120,
+      "total": 2000,
+      "upper_bound_per_M_s": null,
+      "seconds": 41.758
+    },
+    {
+      "toehold_nt": 6,
+      "toehold": "TCTCCA",
+      "k1_per_M_s": 4522612.457034992,
+      "ci95": [
+        3959789.56047749,
+        5095850.581571498
+      ],
+      "forward": 242,
+      "total": 2000,
+      "upper_bound_per_M_s": null,
+      "seconds": 45.653
+    },
+    {
+      "toehold_nt": 7,
+      "toehold": "TCTCCAT",
+      "k1_per_M_s": 4728112.916774498,
+      "ci95": [
+        4101196.3095770003,
+        5349821.909982497
+      ],
+      "forward": 208,
+      "total": 2000,
+      "upper_bound_per_M_s": null,
+      "seconds": 45.31
+    }
+  ],
+  "settings": {
+    "engine": "Multistrand",
+    "version": "2.2",
+    "parameters": "dna04-nupack3",
+    "ensemble": "some-nupack3",
+    "mode": "first_step",
+    "rate_model": "DNA23Metropolis",
+    "trials": 2000,
+    "seed": 12345,
+    "simulation_time": 1.0,
+    "temperature_c": 25.0,
+    "sodium": 0.05,
+    "magnesium": 0.0125,
+    "dangles": "some",
+    "join_concentration": 5e-08,
+    "bootstrap_n": 1000,
+    "boltzmann": true,
+    "rate_model_reference_c": 25.0,
+    "reproducibility": "statistical only: Boltzmann start states come from NUPACK's sample(), which 4.0.2 cannot seed, so repeats vary within the confidence interval",
+    "warnings": []
+  },
+  "branch": "CATTCCTACATTTCA",
+  "expectation": "rises by orders of magnitude from 0 to about 6 nt, then plateaus around 1e6-1e7 /M/s (Zhang & Winfree 2009)",
+  "span_decades": 2.293841156740532
+}

@@ -1,0 +1,13 @@
+{
+  "toe": "CAC",
+  "X5": "CATCCAATATAACCA",
+  "X9": "CACTTCACACAATCA",
+  "X22": "CAATTCACCCATACA",
+  "X23": "CAATCATCTCCTCCA",
+  "X48": "CACTACATATCTTCA",
+  "c_gate_sum": 217.1818556788234,
+  "c_gate_out": 66.68122019233878,
+  "reporter_conc": 174.92703941889204,
+  "c_fuel": 175.84265211936474,
+  "c_threshold": 156.69844622765186
+}

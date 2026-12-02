@@ -1,0 +1,80 @@
+{
+  "timestamp": "20260910_214043",
+  "work_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_214040",
+  "oracle": "seesaw_and/crn_truth_table",
+  "args": {
+    "demo": "both",
+    "max_evals": 150,
+    "seed": 1,
+    "sigma": 0.15,
+    "polish": true,
+    "polish_evals": 25
+  },
+  "phases": [
+    {
+      "phase": "recover",
+      "algorithm": "hill_climb",
+      "seed": 1,
+      "evaluations": 150,
+      "seconds": 186.8,
+      "solved": false,
+      "start_score": -4.225000000000022,
+      "start_table": "1111",
+      "best_score": -1.075000000000002,
+      "best_table": "1??1",
+      "best_min_margin": -1.0,
+      "best": {
+        "k_toehold_bind": 0.0006,
+        "k_toehold_unbind": 5.643061772258777,
+        "k_threshold": 2e-05,
+        "c_gate_sum": 100.0,
+        "c_gate_out": 191.59873926220234,
+        "reporter_conc": 10.0,
+        "c_fuel": 77.13729923676915,
+        "c_threshold": 9.227679098069691
+      },
+      "trajectory_file": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_214040\\trajectory_recover.json"
+    },
+    {
+      "phase": "discover",
+      "algorithm": "anneal",
+      "seed": 1,
+      "evaluations": 150,
+      "seconds": 187.0,
+      "solved": false,
+      "start_score": -1.9746944239349593,
+      "start_table": "0000",
+      "best_score": -1.9725447705573025,
+      "best_table": "0000",
+      "best_min_margin": -1.9975,
+      "best": {
+        "k_toehold_bind": 1.0131578231975659e-06,
+        "k_toehold_unbind": 260.0,
+        "k_threshold": 0.0028193585494507467,
+        "c_gate_sum": 79.79322589345152,
+        "c_gate_out": 195.82301096066536,
+        "reporter_conc": 211.40085788614016,
+        "c_fuel": 173.33032732381614,
+        "c_threshold": 162.69357567614767
+      },
+      "trajectory_file": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_214040\\trajectory_discover.json"
+    }
+  ],
+  "reference_stock": {
+    "score": 1.0467341304207258,
+    "solved": true,
+    "table": "0001",
+    "min_margin": 0.7841,
+    "candidate": {
+      "k_toehold_bind": 5e-05,
+      "k_toehold_unbind": 26.0,
+      "k_threshold": 0.00205,
+      "c_gate_sum": 100.0,
+      "c_gate_out": 50.0,
+      "reporter_conc": 75.0,
+      "c_fuel": 100.0,
+      "c_threshold": 60.0
+    }
+  },
+  "verdict": "FAIL"
+}

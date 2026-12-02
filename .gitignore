@@ -1,0 +1,25 @@
+# --- External repositories -----------------------------------------------------
+# Cloned separately into the project root; see "Replication" in README.md.
+/crn-engine/
+/CRNSimulator/
+
+# --- Thesis documents (kept out of the code repository) ------------------------
+/Proyecto_Tomas_Rojas/
+
+# --- Python --------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Local logs and archives ---------------------------------------------------
+multistrandRun.log
+*.zip
+
+# --- Editors and OS ------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

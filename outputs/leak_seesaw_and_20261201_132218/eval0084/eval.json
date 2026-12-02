@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "case": "00",
+      "expect": 0,
+      "y": 0.2118,
+      "logical": 0,
+      "ok": true,
+      "margin": 0.9576
+    },
+    {
+      "case": "01",
+      "expect": 0,
+      "y": 0.22986,
+      "logical": 0,
+      "ok": true,
+      "margin": 0.954
+    },
+    {
+      "case": "10",
+      "expect": 0,
+      "y": 0.22986,
+      "logical": 0,
+      "ok": true,
+      "margin": 0.954
+    },
+    {
+      "case": "11",
+      "expect": 1,
+      "y": 0.22985,
+      "logical": 0,
+      "ok": false,
+      "margin": -1.954
+    }
+  ],
+  "run_dir": "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_132218/eval0084",
+  "seconds": 0.082,
+  "notes": [],
+  "backend": "python",
+  "toe": "TTA",
+  "dG_toe": -1.717,
+  "dG_thr": -7.727,
+  "access": 0.3411,
+  "rates": {
+    "k_toehold_unbind": 155.659,
+    "k_toehold_bind": 1.93176e-05,
+    "k_threshold": 0.00133354
+  },
+  "k_leak": {
+    "fuel_gate_X23": 3.89467e-10
+  },
+  "k_leak_ratio": {
+    "fuel_gate_X23": 0.3895
+  },
+  "criteria_violations": [],
+  "leak_nM": 0.173458,
+  "min_margin": -1.954,
+  "table": "0000",
+  "table_ok": false,
+  "feasible": false,
+  "margin_floors": [
+    0.8481,
+    0.6746,
+    0.6746,
+    7.1635
+  ]
+}

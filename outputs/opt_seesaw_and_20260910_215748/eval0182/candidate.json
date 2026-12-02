@@ -1,0 +1,10 @@
+{
+  "k_toehold_bind": 5e-07,
+  "k_toehold_unbind": 0.26,
+  "k_threshold": 0.2,
+  "c_gate_sum": 10.0,
+  "c_gate_out": 10.0,
+  "reporter_conc": 15.761176666119551,
+  "c_fuel": 171.33620586658293,
+  "c_threshold": 250.0
+}

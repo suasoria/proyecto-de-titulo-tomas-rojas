@@ -1,0 +1,6 @@
+
+Your Wolfram Engine installation is not activated or is experiencing a license-related problem.
+
+Please run wolframscript with the -activate option, and then try
+ your original wolframscript command again.
+

@@ -1,0 +1,56 @@
+{
+  "timestamp": "20260910_213921",
+  "work_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_213918",
+  "oracle": "seesaw_and/crn_truth_table",
+  "args": {
+    "demo": "recover",
+    "max_evals": 60,
+    "seed": 1,
+    "sigma": 0.15,
+    "polish": false,
+    "polish_evals": 25
+  },
+  "phases": [
+    {
+      "phase": "recover",
+      "algorithm": "hill_climb",
+      "seed": 1,
+      "evaluations": 5,
+      "seconds": 6.2,
+      "solved": true,
+      "start_score": -9.226953415161683,
+      "start_table": "0111",
+      "best_score": 0.9878535614525404,
+      "best_table": "0001",
+      "best_min_margin": 0.7275,
+      "best": {
+        "k_toehold_bind": 5e-05,
+        "k_toehold_unbind": 12.817555540781898,
+        "k_threshold": 0.00205,
+        "c_gate_sum": 100.0,
+        "c_gate_out": 50.0,
+        "reporter_conc": 75.0,
+        "c_fuel": 100.0,
+        "c_threshold": 55.76857102546748
+      },
+      "trajectory_file": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_213918\\trajectory_recover.json"
+    }
+  ],
+  "reference_stock": {
+    "score": 1.0467341304207258,
+    "solved": true,
+    "table": "0001",
+    "min_margin": 0.7841,
+    "candidate": {
+      "k_toehold_bind": 5e-05,
+      "k_toehold_unbind": 26.0,
+      "k_threshold": 0.00205,
+      "c_gate_sum": 100.0,
+      "c_gate_out": 50.0,
+      "reporter_conc": 75.0,
+      "c_fuel": 100.0,
+      "c_threshold": 60.0
+    }
+  },
+  "verdict": "PASS"
+}

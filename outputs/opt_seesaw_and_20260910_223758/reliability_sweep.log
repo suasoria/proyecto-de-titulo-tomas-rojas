@@ -1,0 +1,13 @@
+Reliability: does each search reach a passing set within 250 evaluations?
+seed phase     algo         1st ok  solved  margin
+   1 recover   hill_climb      187    True   0.028
+   1 discover  anneal          146    True   0.314
+   2 recover   hill_climb       30    True   0.727
+   2 discover  anneal           28    True   0.000
+   3 recover   hill_climb      235    True   0.152
+   3 discover  anneal          157    True   0.000
+   4 recover   hill_climb      192    True   0.080
+   4 discover  anneal          148    True   0.066
+
+recover  : 4/4 seeds reached a passing parameter set
+discover : 4/4 seeds reached a passing parameter set

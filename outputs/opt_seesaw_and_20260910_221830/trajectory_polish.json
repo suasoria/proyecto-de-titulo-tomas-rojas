@@ -1,0 +1,1753 @@
+{
+  "algorithm": "hill_climb",
+  "oracle": "seesaw_and/crn_truth_table",
+  "seed": 102,
+  "space": [
+    {
+      "name": "k_toehold_bind",
+      "low": 5e-07,
+      "high": 0.005,
+      "log": true,
+      "unit": "/nM/s"
+    },
+    {
+      "name": "k_toehold_unbind",
+      "low": 0.26,
+      "high": 260.0,
+      "log": true,
+      "unit": "/s"
+    },
+    {
+      "name": "k_threshold",
+      "low": 2e-05,
+      "high": 0.2,
+      "log": true,
+      "unit": "/nM/s"
+    },
+    {
+      "name": "c_gate_sum",
+      "low": 10.0,
+      "high": 250.0,
+      "log": false,
+      "unit": "nM"
+    },
+    {
+      "name": "c_gate_out",
+      "low": 10.0,
+      "high": 250.0,
+      "log": false,
+      "unit": "nM"
+    },
+    {
+      "name": "reporter_conc",
+      "low": 10.0,
+      "high": 250.0,
+      "log": false,
+      "unit": "nM"
+    },
+    {
+      "name": "c_fuel",
+      "low": 0.0,
+      "high": 250.0,
+      "log": false,
+      "unit": "nM"
+    },
+    {
+      "name": "c_threshold",
+      "low": 5.0,
+      "high": 250.0,
+      "log": false,
+      "unit": "nM"
+    }
+  ],
+  "solved": true,
+  "seconds": 31.3,
+  "evaluations": 25,
+  "best": {
+    "k_toehold_bind": 0.0005792282708892364,
+    "k_toehold_unbind": 43.133364868840424,
+    "k_threshold": 0.08111676625756878,
+    "c_gate_sum": 200.42114258925008,
+    "c_gate_out": 215.53998212898432,
+    "reporter_conc": 134.47895520275392,
+    "c_fuel": 87.154245838225,
+    "c_threshold": 85.49213591440872
+  },
+  "best_score": 3.7541695904716774,
+  "best_detail": {
+    "cases": [
+      {
+        "case": "00",
+        "expect": 0,
+        "y": 0.09569,
+        "logical": 0,
+        "ok": true,
+        "margin": 0.9809
+      },
+      {
+        "case": "01",
+        "expect": 0,
+        "y": 0.67486,
+        "logical": 0,
+        "ok": true,
+        "margin": 0.865
+      },
+      {
+        "case": "10",
+        "expect": 0,
+        "y": 0.67486,
+        "logical": 0,
+        "ok": true,
+        "margin": 0.865
+      },
+      {
+        "case": "11",
+        "expect": 1,
+        "y": 91.66211,
+        "logical": 1,
+        "ok": true,
+        "margin": 16.3324
+      }
+    ],
+    "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0086",
+    "seconds": 1.2,
+    "notes": [],
+    "capped_sum": 3.7109,
+    "min_margin": 0.865,
+    "mean_margin": 4.7608,
+    "table": "0001",
+    "n_ok": 4
+  },
+  "solution": {
+    "k_toehold_bind": 0.0005792282708892364,
+    "k_toehold_unbind": 43.133364868840424,
+    "k_threshold": 0.08111676625756878,
+    "c_gate_sum": 200.42114258925008,
+    "c_gate_out": 215.53998212898432,
+    "reporter_conc": 134.47895520275392,
+    "c_fuel": 87.154245838225,
+    "c_threshold": 85.49213591440872
+  },
+  "solution_score": 3.7541695904716774,
+  "solution_detail": {
+    "cases": [
+      {
+        "case": "00",
+        "expect": 0,
+        "y": 0.09569,
+        "logical": 0,
+        "ok": true,
+        "margin": 0.9809
+      },
+      {
+        "case": "01",
+        "expect": 0,
+        "y": 0.67486,
+        "logical": 0,
+        "ok": true,
+        "margin": 0.865
+      },
+      {
+        "case": "10",
+        "expect": 0,
+        "y": 0.67486,
+        "logical": 0,
+        "ok": true,
+        "margin": 0.865
+      },
+      {
+        "case": "11",
+        "expect": 1,
+        "y": 91.66211,
+        "logical": 1,
+        "ok": true,
+        "margin": 16.3324
+      }
+    ],
+    "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0086",
+    "seconds": 1.2,
+    "notes": [],
+    "capped_sum": 3.7109,
+    "min_margin": 0.865,
+    "mean_margin": 4.7608,
+    "table": "0001",
+    "n_ok": 4
+  },
+  "steps": [
+    {
+      "i": 0,
+      "kind": "start",
+      "score": 3.4617204281495506,
+      "solved": true,
+      "accepted": true,
+      "best_score": 3.4617204281495506,
+      "seconds": 1.3,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 191.35891688201542,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 179.28283361218374,
+        "c_fuel": 118.19487802457817,
+        "c_threshold": 60.254254735232465
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.14053,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9719
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.36628,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7267
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.36628,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7267
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 147.94062,
+            "logical": 1,
+            "ok": true,
+            "margin": 27.5881
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0062",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 3.4254,
+        "min_margin": 0.7267,
+        "mean_margin": 7.5034,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 1,
+      "kind": "step",
+      "score": 3.461669039276858,
+      "solved": true,
+      "accepted": false,
+      "best_score": 3.4617204281495506,
+      "seconds": 1.2,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 191.35891688201542,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 197.60442034151112,
+        "c_fuel": 118.19487802457817,
+        "c_threshold": 60.254254735232465
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.14053,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9719
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.3664,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7267
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.3664,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7267
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 147.94062,
+            "logical": 1,
+            "ok": true,
+            "margin": 27.5881
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0063",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 3.4253,
+        "min_margin": 0.7267,
+        "mean_margin": 7.5034,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 2,
+      "kind": "step",
+      "score": 2.756334593862014,
+      "solved": true,
+      "accepted": false,
+      "best_score": 3.4617204281495506,
+      "seconds": 1.2,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.036724225835865064,
+        "c_gate_sum": 191.35891688201542,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 179.28283361218374,
+        "c_fuel": 149.29321907779328,
+        "c_threshold": 60.254254735232465
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.31024,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.938
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 3.00394,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.3992
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 3.00394,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.3992
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 178.8167,
+            "logical": 1,
+            "ok": true,
+            "margin": 33.7633
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0064",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 2.7364,
+        "min_margin": 0.3992,
+        "mean_margin": 8.8749,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 3,
+      "kind": "step",
+      "score": 2.9282972092174555,
+      "solved": true,
+      "accepted": false,
+      "best_score": 3.4617204281495506,
+      "seconds": 1.3,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.04239116457820035,
+        "c_gate_sum": 191.35891688201542,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 179.28283361218374,
+        "c_fuel": 118.19487802457817,
+        "c_threshold": 60.254254735232465
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.26879,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9462
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 2.60474,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.4791
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 2.60474,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.4791
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 147.94062,
+            "logical": 1,
+            "ok": true,
+            "margin": 27.5881
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0065",
+        "seconds": 1.3,
+        "notes": [],
+        "capped_sum": 2.9043,
+        "min_margin": 0.4791,
+        "mean_margin": 7.3731,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 4,
+      "kind": "step",
+      "score": 3.4617350123165216,
+      "solved": true,
+      "accepted": true,
+      "best_score": 3.4617350123165216,
+      "seconds": 1.3,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 179.28283361218374,
+        "c_fuel": 119.57834072869251,
+        "c_threshold": 60.254254735232465
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.14053,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9719
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.36624,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7268
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.36624,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7268
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 149.32409,
+            "logical": 1,
+            "ok": true,
+            "margin": 27.8648
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0066",
+        "seconds": 1.3,
+        "notes": [],
+        "capped_sum": 3.4254,
+        "min_margin": 0.7268,
+        "mean_margin": 7.5726,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 5,
+      "kind": "step",
+      "score": 1.0736923995775942,
+      "solved": false,
+      "accepted": false,
+      "best_score": 3.4617350123165216,
+      "seconds": 1.2,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.01405388028828556,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 193.5871438510879,
+        "reporter_conc": 179.28283361218374,
+        "c_fuel": 119.57834072869251,
+        "c_threshold": 60.254254735232465
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.72213,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8556
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 6.90703,
+            "logical": null,
+            "ok": false,
+            "margin": -0.3814
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 6.90703,
+            "logical": null,
+            "ok": false,
+            "margin": -0.3814
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 149.32409,
+            "logical": 1,
+            "ok": true,
+            "margin": 27.8648
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0067",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 1.0928,
+        "min_margin": -0.3814,
+        "mean_margin": 6.9894,
+        "table": "0??1",
+        "n_ok": 2
+      }
+    },
+    {
+      "i": 6,
+      "kind": "step",
+      "score": 2.6850347226402715,
+      "solved": true,
+      "accepted": false,
+      "best_score": 3.4617350123165216,
+      "seconds": 1.2,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.03478397947576074,
+        "c_gate_sum": 179.41250249578846,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 179.28283361218374,
+        "c_fuel": 119.57834072869251,
+        "c_threshold": 60.254254735232465
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.32752,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9345
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 3.16942,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.3661
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 3.16942,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.3661
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 149.32409,
+            "logical": 1,
+            "ok": true,
+            "margin": 27.8648
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0068",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 2.6667,
+        "min_margin": 0.3661,
+        "mean_margin": 7.3829,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 7,
+      "kind": "step",
+      "score": 3.435874955958763,
+      "solved": true,
+      "accepted": false,
+      "best_score": 3.4617350123165216,
+      "seconds": 1.3,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 215.07320986020432,
+        "c_gate_out": 226.5462588250599,
+        "reporter_conc": 179.28283361218374,
+        "c_fuel": 119.57834072869251,
+        "c_threshold": 60.254254735232465
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.14672,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9707
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.4263,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7147
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.4263,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7147
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 149.32409,
+            "logical": 1,
+            "ok": true,
+            "margin": 27.8648
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0069",
+        "seconds": 1.3,
+        "notes": [],
+        "capped_sum": 3.4001,
+        "min_margin": 0.7147,
+        "mean_margin": 7.5662,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 8,
+      "kind": "step",
+      "score": 3.461907659781183,
+      "solved": true,
+      "accepted": true,
+      "best_score": 3.461907659781183,
+      "seconds": 1.3,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 159.0942003721172,
+        "c_fuel": 91.71965237766753,
+        "c_threshold": 60.254254735232465
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.14052,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9719
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.36582,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7268
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.36582,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7268
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 121.4654,
+            "logical": 1,
+            "ok": true,
+            "margin": 22.2931
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0070",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 3.4256,
+        "min_margin": 0.7268,
+        "mean_margin": 6.1797,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 9,
+      "kind": "step",
+      "score": 3.308766061111543,
+      "solved": true,
+      "accepted": false,
+      "best_score": 3.461907659781183,
+      "seconds": 1.3,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.06428698964520978,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 159.0942003721172,
+        "c_fuel": 91.71965237766753,
+        "c_threshold": 60.254254735232465
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.17729,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9645
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.72141,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.6557
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.72141,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.6557
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 121.4654,
+            "logical": 1,
+            "ok": true,
+            "margin": 22.2931
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0071",
+        "seconds": 1.3,
+        "notes": [],
+        "capped_sum": 3.276,
+        "min_margin": 0.6557,
+        "mean_margin": 6.1423,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 10,
+      "kind": "step",
+      "score": 3.444831356268055,
+      "solved": true,
+      "accepted": false,
+      "best_score": 3.461907659781183,
+      "seconds": 1.2,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 223.29543391658734,
+        "reporter_conc": 159.0942003721172,
+        "c_fuel": 91.71965237766753,
+        "c_threshold": 60.254254735232465
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.14461,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9711
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.40548,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7189
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.40548,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7189
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 121.4654,
+            "logical": 1,
+            "ok": true,
+            "margin": 22.2931
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0072",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 3.4089,
+        "min_margin": 0.7189,
+        "mean_margin": 6.1755,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 11,
+      "kind": "step",
+      "score": 1.1843353258598985,
+      "solved": false,
+      "accepted": false,
+      "best_score": 3.461907659781183,
+      "seconds": 1.3,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 159.0942003721172,
+        "c_fuel": 91.71965237766753,
+        "c_threshold": 93.30575117719727
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.0878,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9824
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.59346,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8813
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.59346,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8813
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 2.568,
+            "logical": 0,
+            "ok": false,
+            "margin": -1.4864
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0073",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 1.2587,
+        "min_margin": -1.4864,
+        "mean_margin": 0.3147,
+        "table": "0000",
+        "n_ok": 3
+      }
+    },
+    {
+      "i": 12,
+      "kind": "step",
+      "score": 3.4619399132601045,
+      "solved": true,
+      "accepted": true,
+      "best_score": 3.4619399132601045,
+      "seconds": 1.2,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 152.51307629414902,
+        "c_fuel": 91.71965237766753,
+        "c_threshold": 60.254254735232465
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.14052,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9719
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.36575,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7269
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.36575,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7269
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 121.4654,
+            "logical": 1,
+            "ok": true,
+            "margin": 22.2931
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0074",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 3.4256,
+        "min_margin": 0.7269,
+        "mean_margin": 6.1797,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 13,
+      "kind": "step",
+      "score": 3.7521625914074956,
+      "solved": true,
+      "accepted": true,
+      "best_score": 3.7521625914074956,
+      "seconds": 1.2,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 144.05708144465885,
+        "c_fuel": 91.71965237766753,
+        "c_threshold": 85.49213591440872
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.09634,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9807
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.67944,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8641
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.67944,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8641
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 96.22752,
+            "logical": 1,
+            "ok": true,
+            "margin": 17.2455
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0075",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 3.709,
+        "min_margin": 0.8641,
+        "mean_margin": 4.9886,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 14,
+      "kind": "step",
+      "score": 1.021285935316592,
+      "solved": false,
+      "accepted": false,
+      "best_score": 3.7521625914074956,
+      "seconds": 1.2,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 200.99731369556974,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 144.05708144465885,
+        "c_fuel": 91.71965237766753,
+        "c_threshold": 102.07540546940062
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.07985,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.984
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.52044,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8959
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.52044,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8959
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 1.64491,
+            "logical": 0,
+            "ok": false,
+            "margin": -1.671
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0076",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 1.1048,
+        "min_margin": -1.671,
+        "mean_margin": 0.2762,
+        "table": "0000",
+        "n_ok": 3
+      }
+    },
+    {
+      "i": 15,
+      "kind": "step",
+      "score": 1.43442152261246,
+      "solved": false,
+      "accepted": false,
+      "best_score": 3.7521625914074956,
+      "seconds": 1.2,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.009080424332375991,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 144.05708144465885,
+        "c_fuel": 91.71965237766753,
+        "c_threshold": 85.49213591440872
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.85823,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8284
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 5.96081,
+            "logical": null,
+            "ok": false,
+            "margin": -0.1922
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 5.96081,
+            "logical": null,
+            "ok": false,
+            "margin": -0.1922
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 96.22752,
+            "logical": 1,
+            "ok": true,
+            "margin": 17.2455
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0077",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 1.444,
+        "min_margin": -0.1922,
+        "mean_margin": 4.4224,
+        "table": "0??1",
+        "n_ok": 2
+      }
+    },
+    {
+      "i": 16,
+      "kind": "step",
+      "score": 3.752177721991708,
+      "solved": true,
+      "accepted": true,
+      "best_score": 3.752177721991708,
+      "seconds": 1.3,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 144.05708144465885,
+        "c_fuel": 80.23067032420137,
+        "c_threshold": 85.49213591440872
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.09634,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9807
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.6794,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8641
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.6794,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8641
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 84.73853,
+            "logical": 1,
+            "ok": true,
+            "margin": 14.9477
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0078",
+        "seconds": 1.3,
+        "notes": [],
+        "capped_sum": 3.709,
+        "min_margin": 0.8641,
+        "mean_margin": 4.4142,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 17,
+      "kind": "step",
+      "score": 1.0460497289110986,
+      "solved": false,
+      "accepted": false,
+      "best_score": 3.752177721991708,
+      "seconds": 1.2,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 144.05708144465885,
+        "c_fuel": 80.23067032420137,
+        "c_threshold": 99.62577053504525
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.08192,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9836
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.53885,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8922
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.53885,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8922
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 1.79989,
+            "logical": 0,
+            "ok": false,
+            "margin": -1.64
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0079",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 1.1281,
+        "min_margin": -1.64,
+        "mean_margin": 0.282,
+        "table": "0000",
+        "n_ok": 3
+      }
+    },
+    {
+      "i": 18,
+      "kind": "step",
+      "score": 3.752184510242862,
+      "solved": true,
+      "accepted": true,
+      "best_score": 3.752184510242862,
+      "seconds": 1.3,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 144.05708144465885,
+        "c_fuel": 75.47198484524887,
+        "c_threshold": 85.49213591440872
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.09634,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9807
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.67939,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8641
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.67939,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8641
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 79.97985,
+            "logical": 1,
+            "ok": true,
+            "margin": 13.996
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0080",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 3.709,
+        "min_margin": 0.8641,
+        "mean_margin": 4.1762,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 19,
+      "kind": "step",
+      "score": 3.7521852425007216,
+      "solved": true,
+      "accepted": true,
+      "best_score": 3.7521852425007216,
+      "seconds": 1.2,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 134.47895520275392,
+        "c_fuel": 87.154245838225,
+        "c_threshold": 85.49213591440872
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.09634,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9807
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.67938,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8641
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.67938,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8641
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 91.66211,
+            "logical": 1,
+            "ok": true,
+            "margin": 16.3324
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0081",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 3.709,
+        "min_margin": 0.8641,
+        "mean_margin": 4.7604,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 20,
+      "kind": "step",
+      "score": 3.752178720923948,
+      "solved": true,
+      "accepted": false,
+      "best_score": 3.7521852425007216,
+      "seconds": 1.3,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 191.5792978204066,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 134.47895520275392,
+        "c_fuel": 87.154245838225,
+        "c_threshold": 85.49213591440872
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.09634,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9807
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.6794,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8641
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.6794,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8641
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 91.66211,
+            "logical": 1,
+            "ok": true,
+            "margin": 16.3324
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0082",
+        "seconds": 1.3,
+        "notes": [],
+        "capped_sum": 3.709,
+        "min_margin": 0.8641,
+        "mean_margin": 4.7603,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 21,
+      "kind": "step",
+      "score": 3.5599070285801893,
+      "solved": true,
+      "accepted": false,
+      "best_score": 3.7521852425007216,
+      "seconds": 1.2,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.049218492953847476,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 134.47895520275392,
+        "c_fuel": 87.154245838225,
+        "c_threshold": 85.49213591440872
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.15873,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9683
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.11792,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7764
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.11792,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7764
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 91.66211,
+            "logical": 1,
+            "ok": true,
+            "margin": 16.3324
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0083",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 3.5211,
+        "min_margin": 0.7764,
+        "mean_margin": 4.7134,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 22,
+      "kind": "step",
+      "score": 3.6237978507621316,
+      "solved": true,
+      "accepted": false,
+      "best_score": 3.7521852425007216,
+      "seconds": 1.3,
+      "candidate": {
+        "k_toehold_bind": 0.0008298079123942594,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 217.2972370424972,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 134.47895520275392,
+        "c_fuel": 87.154245838225,
+        "c_threshold": 85.49213591440872
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.13799,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9724
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.97221,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8056
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.97221,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8056
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 91.66211,
+            "logical": 1,
+            "ok": true,
+            "margin": 16.3324
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0084",
+        "seconds": 1.3,
+        "notes": [],
+        "capped_sum": 3.5835,
+        "min_margin": 0.8056,
+        "mean_margin": 4.729,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 23,
+      "kind": "step",
+      "score": 3.752185234864405,
+      "solved": true,
+      "accepted": false,
+      "best_score": 3.7521852425007216,
+      "seconds": 1.2,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.465861914468725,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 216.98698631810268,
+        "reporter_conc": 134.47895520275392,
+        "c_fuel": 87.154245838225,
+        "c_threshold": 85.49213591440872
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.09634,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9807
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.67938,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8641
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.67938,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8641
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 91.66211,
+            "logical": 1,
+            "ok": true,
+            "margin": 16.3324
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0085",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 3.709,
+        "min_margin": 0.8641,
+        "mean_margin": 4.7604,
+        "table": "0001",
+        "n_ok": 4
+      }
+    },
+    {
+      "i": 24,
+      "kind": "step",
+      "score": 3.7541695904716774,
+      "solved": true,
+      "accepted": true,
+      "best_score": 3.7541695904716774,
+      "seconds": 1.2,
+      "candidate": {
+        "k_toehold_bind": 0.0005792282708892364,
+        "k_toehold_unbind": 43.133364868840424,
+        "k_threshold": 0.08111676625756878,
+        "c_gate_sum": 200.42114258925008,
+        "c_gate_out": 215.53998212898432,
+        "reporter_conc": 134.47895520275392,
+        "c_fuel": 87.154245838225,
+        "c_threshold": 85.49213591440872
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.09569,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9809
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.67486,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.865
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.67486,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.865
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 91.66211,
+            "logical": 1,
+            "ok": true,
+            "margin": 16.3324
+          }
+        ],
+        "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_221830\\eval0086",
+        "seconds": 1.2,
+        "notes": [],
+        "capped_sum": 3.7109,
+        "min_margin": 0.865,
+        "mean_margin": 4.7608,
+        "table": "0001",
+        "n_ok": 4
+      }
+    }
+  ]
+}

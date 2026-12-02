@@ -1,0 +1,91 @@
+
+FrontEndObject::notavail: A front end is not available; certain operations require a front end.
+
+unicodeCharacters::missing: It appears that the file 'UnicodeCharacters.tr' has not been included in your installation of Mathematica. The file 'UnicodeCharacters.tr' is necessary for Notation to determine the precedences of characters. Unfortunately Notation will not run without this file. This sometimes occurs in installations inside WRI.
+
+StringToStream::string: String expected at position 1 in StringToStream[$Failed].
+
+Close::stream: $Failed is not a string, SocketObject, InputStream[ ] or OutputStream[ ].
+
+Options::optnf: InputAliases is not a known option for Null.
+
+Part::partw: Part 1 of {} does not exist.
+
+SetOptions::optnf: InputAliases is not a known option for Null.
+
+Options::optnf: InputAliases is not a known option for Null.
+
+Part::partw: Part 1 of {} does not exist.
+
+Join::heads: Heads Part and List at positions 1 and 2 are expected to be the same.
+
+Part::pkspec1: The expression {notation -> RowBox[{Notation, [, RowBox[{TemplateBox[{[*]}, NotationTemplateTag],  , <==>,  , TemplateBox[{[ ]}, NotationTemplateTag]}], ]}], notation> -> RowBox[{Notation, [, RowBox[{TemplateBox[{[*]}, NotationTemplateTag],  , ==>,  , TemplateBox[{[ ]}, NotationTemplateTag]}], ]}], notation< -> RowBox[{Notation, [, RowBox[{TemplateBox[{[*]}, NotationTemplateTag],  , <==,  , TemplateBox[{[ ]}, NotationTemplateTag]}], ]}], symb -> RowBox[{Symbolize, [, TemplateBox[{[*]}, NotationTemplateTag], ]}], infixnotation -> RowBox[{InfixNotation, [, RowBox[{TemplateBox[{[*]}, NotationTemplateTag], ,, [ ]}], ]}], addia -> RowBox[{AddInputAlias, [, RowBox[{"[*]", ->, TemplateBox[{[ ]}, NotationTemplateTag]}], ]}], pattwraper -> TemplateBox[{[*]}, NotationPatternTag], madeboxeswraper -> TemplateBox[{[*]}, NotationMadeBoxesTag]} cannot be used as a part specification.
+
+SetOptions::optnf: InputAliases is not a known option for Null.
+
+FrontEndObject::notavail: A front end is not available; certain operations require a front end.
+
+FrontEndObject::notavail: A front end is not available; certain operations require a front end.
+
+General::stop: Further output of FrontEndObject::notavail will be suppressed during this calculation.
+
+Notation::brepbxs: Cannot parse the internal representation 'ParsedBoxWrapper[RowBox[{rxn, [, RowBox[{r_, ,, p_, ,, k_}], ]}]]' occurring in Notation[ParsedBoxWrapper[RowBox[{r_,  , OverscriptBox[->, RowBox[{ , k_,  }]],  , p_,  }]] <==> ParsedBoxWrapper[RowBox[{rxn, [, RowBox[{r_, ,, p_, ,, k_}], ]}]]]
+
+Notation::brepbxs: Cannot parse the internal representation 'ParsedBoxWrapper[RowBox[{revrxn, [, RowBox[{r_, ,, p_, ,, k1_, ,, k2_}], ]}]]' occurring in Notation[ParsedBoxWrapper[RowBox[{r_,  , UnderoverscriptBox[\[RightArrowLeftArrow], k2_, k1_],  , p_,  }]] <==> ParsedBoxWrapper[RowBox[{revrxn, [, RowBox[{r_, ,, p_, ,, k1_, ,, k2_}], ]}]]]
+
+AddInputAlias::badnb: The second argument of AddInputAlias[ParsedBoxWrapper[RowBox[{[ ],  , OverscriptBox[->, RowBox[{ , [ ],  }]],  , [ ],  }]], rxn] is not a notebook object.
+
+AddInputAlias::badnb: The second argument of AddInputAlias[ParsedBoxWrapper[RowBox[{[ ],  , UnderoverscriptBox[\[RightArrowLeftArrow], [ ], [ ]],  , [ ],  }]], revrxn] is not a notebook object.
+FINAL	sp10	50.00000000000002
+TRACE_HEADER	Time	sp10
+TRACE	0.	0.
+TRACE	720.	50.00000000000002
+TRACE	1440.	50.00000000000002
+TRACE	2160.	50.00000000000002
+TRACE	2880.	50.00000000000002
+TRACE	3600.	50.00000000000002
+TRACE	4320.	50.00000000000002
+TRACE	5040.	50.00000000000002
+TRACE	5760.	50.00000000000002
+TRACE	6480.	50.00000000000002
+TRACE	7200.	50.00000000000002
+TRACE	7920.	50.00000000000002
+TRACE	8640.	50.00000000000002
+TRACE	9360.	50.00000000000002
+TRACE	10080.	50.00000000000002
+TRACE	10800.	50.00000000000002
+TRACE	11520.	50.00000000000002
+TRACE	12240.	50.00000000000002
+TRACE	12960.	50.00000000000002
+TRACE	13680.	50.00000000000002
+TRACE	14400.	50.00000000000002
+TRACE	15120.	50.00000000000002
+TRACE	15840.	50.00000000000002
+TRACE	16560.	50.00000000000002
+TRACE	17280.	50.00000000000002
+TRACE	18000.	50.00000000000002
+TRACE	18720.	50.00000000000002
+TRACE	19440.	50.00000000000002
+TRACE	20160.	50.00000000000002
+TRACE	20880.	50.00000000000002
+TRACE	21600.	50.00000000000002
+TRACE	22320.	50.00000000000002
+TRACE	23040.	50.00000000000002
+TRACE	23760.	50.00000000000002
+TRACE	24480.	50.00000000000002
+TRACE	25200.	50.00000000000002
+TRACE	25920.	50.00000000000002
+TRACE	26640.	50.00000000000002
+TRACE	27360.	50.00000000000002
+TRACE	28080.	50.00000000000002
+TRACE	28800.	50.00000000000002
+TRACE	29520.	50.00000000000002
+TRACE	30240.	50.00000000000002
+TRACE	30960.	50.00000000000002
+TRACE	31680.	50.00000000000002
+TRACE	32400.	50.00000000000002
+TRACE	33120.	50.00000000000002
+TRACE	33840.	50.00000000000002
+TRACE	34560.	50.00000000000002
+TRACE	35280.	50.00000000000002
+TRACE	36000.	50.00000000000002

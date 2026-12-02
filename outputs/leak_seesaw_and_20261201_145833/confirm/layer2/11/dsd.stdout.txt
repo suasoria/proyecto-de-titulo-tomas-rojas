@@ -1,0 +1,7 @@
+Loading file: /home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_145833/confirm/layer2/11/dsd.dna
+Commit number 2d47020
+/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_145833/confirm/layer2/11/azure.xml not found, run-on-Azure disabled
+Loading file: /home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_145833/confirm/layer2/11/dsd.dna
+Simulating...
+Completed: 23.230000 seconds
+---------------------------------

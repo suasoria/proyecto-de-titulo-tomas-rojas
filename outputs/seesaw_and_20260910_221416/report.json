@@ -1,0 +1,80 @@
+{
+  "circuit": "seesaw_and",
+  "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\seesaw_and_20260910_221416",
+  "timestamp": "20260910_221416",
+  "mode": "truth_table",
+  "cases": [
+    {
+      "case": "00",
+      "subs": {
+        "A": "OFF",
+        "B": "OFF"
+      },
+      "expect": 0,
+      "dsd_value": 0.11103,
+      "dsd_logical": 0,
+      "dsd_ok": true,
+      "crn_output_species": "sp10",
+      "crn_value": 0.11103,
+      "crn_logical": 0,
+      "crn_ok": true
+    },
+    {
+      "case": "01",
+      "subs": {
+        "A": "OFF",
+        "B": "ON"
+      },
+      "expect": 0,
+      "dsd_value": 1.07949,
+      "dsd_logical": 0,
+      "dsd_ok": true,
+      "crn_output_species": "sp10",
+      "crn_value": 1.07949,
+      "crn_logical": 0,
+      "crn_ok": true
+    },
+    {
+      "case": "10",
+      "subs": {
+        "A": "ON",
+        "B": "OFF"
+      },
+      "expect": 0,
+      "dsd_value": 1.07949,
+      "dsd_logical": 0,
+      "dsd_ok": true,
+      "crn_output_species": "sp10",
+      "crn_value": 1.07949,
+      "crn_logical": 0,
+      "crn_ok": true
+    },
+    {
+      "case": "11",
+      "subs": {
+        "A": "ON",
+        "B": "ON"
+      },
+      "expect": 1,
+      "dsd_value": 49.79653,
+      "dsd_logical": 1,
+      "dsd_ok": true,
+      "crn_output_species": "sp10",
+      "crn_value": 49.79653,
+      "crn_logical": 1,
+      "crn_ok": true
+    }
+  ],
+  "verdict": "PASS",
+  "description": "2-input seesaw AND gate, Qian & Winfree 2011 seesaw motif. Preamble + macros in dsd.dna are verbatim from the repo's 4-bit square-root circuit model; the top-level process is a minimal standalone AND (summation node X22, threshold 1.2x, output node X48, reporter fluor 'yout'). @@A@@ / @@B@@ are substituted with OFF or ON per case.",
+  "checks": {
+    "dsd_truth_table": {
+      "ok": true
+    },
+    "crn_truth_table": {
+      "ok": true,
+      "informational": true
+    }
+  },
+  "crn_gates": false
+}

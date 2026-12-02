@@ -1,0 +1,67 @@
+{
+  "dir": "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261202_002440/confirm",
+  "python": {
+    "yout_00": 0.0915855743418626,
+    "yout_01": 0.8009306244256759,
+    "yout_10": 0.8009306244256753,
+    "yout_11": 46.098476025968175,
+    "yout_blank": 0.009392485356315284
+  },
+  "layer1": {
+    "finals": {
+      "yout_00": 0.09158538657255987,
+      "yout_01": 0.8009296680745002,
+      "yout_10": 0.8009296957598172,
+      "yout_11": 46.098443677342246,
+      "yout_blank": 0.009392485336024353
+    },
+    "notes": [],
+    "max_rel_diff_vs_python": 2.028062190747186e-06
+  },
+  "layer2": {
+    "truth_table_ok": true,
+    "cases": [
+      {
+        "case": "00",
+        "expect": 0,
+        "y": 0.08224089486357584,
+        "logical": 0,
+        "ok": true,
+        "notes": []
+      },
+      {
+        "case": "01",
+        "expect": 0,
+        "y": 0.7919924793534306,
+        "logical": 0,
+        "ok": true,
+        "notes": []
+      },
+      {
+        "case": "10",
+        "expect": 0,
+        "y": 0.7919924793534381,
+        "logical": 0,
+        "ok": true,
+        "notes": []
+      },
+      {
+        "case": "11",
+        "expect": 1,
+        "y": 46.098397564754144,
+        "logical": 1,
+        "ok": true,
+        "notes": []
+      }
+    ],
+    "python_without_leak": {
+      "yout_00": 0.08224108261562936,
+      "yout_01": 0.7919934126947621,
+      "yout_10": 0.791993412694766,
+      "yout_11": 46.09842982959652,
+      "yout_blank": 0.0
+    },
+    "max_rel_diff_vs_python_without_leak": 2.2555215239373572e-06,
+    "note": "designed network only; leak reactions are not in the Layer-2 model"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "timestamp": "20261202_004542",
+  "work_dir": "/home/Prometheus/Documents/ClaudeAccesible/outputs/opt_seesaw_or_20261202_004539",
+  "oracle": "seesaw_and/crn_truth_table",
+  "args": {
+    "demo": "both",
+    "circuit": "seesaw_or",
+    "max_evals": 250,
+    "seed": 1,
+    "sigma": 0.15,
+    "baseline": 40,
+    "patience": 20
+  },
+  "phases": [
+    {
+      "phase": "recover",
+      "algorithm": "hill_climb",
+      "seed": 1,
+      "evaluations": 250,
+      "seconds": 408.1,
+      "solved": true,
+      "start_score": -1.2000000000000055,
+      "start_table": "1111",
+      "first_solved_at": 28,
+      "best_score": 3.6447281256838022,
+      "best_table": "0111",
+      "best_min_margin": 0.614,
+      "best": {
+        "k_toehold_bind": 0.00010293062751789562,
+        "k_toehold_unbind": 0.3651486620434767,
+        "k_threshold": 0.0005219878442851684,
+        "c_gate_sum": 98.2267933241148,
+        "c_gate_out": 124.57803523419103,
+        "reporter_conc": 49.75440632688969,
+        "c_fuel": 124.96243376487415,
+        "c_threshold": 68.06218058781741
+      },
+      "trajectory_file": "/home/Prometheus/Documents/ClaudeAccesible/outputs/opt_seesaw_or_20261202_004539/trajectory_recover.json"
+    },
+    {
+      "phase": "discover",
+      "algorithm": "anneal",
+      "seed": 1,
+      "evaluations": 250,
+      "seconds": 383.7,
+      "solved": true,
+      "start_score": -5.09933412919354,
+      "start_table": "0000",
+      "first_solved_at": 30,
+      "best_score": 3.4464209600031204,
+      "best_table": "0111",
+      "best_min_margin": 0.4252,
+      "best": {
+        "k_toehold_bind": 3.58892673869126e-05,
+        "k_toehold_unbind": 27.17713528480486,
+        "k_threshold": 6.305850822419536e-05,
+        "c_gate_sum": 159.27268670914378,
+        "c_gate_out": 250.0,
+        "reporter_conc": 125.37012198447643,
+        "c_fuel": 35.244938572353085,
+        "c_threshold": 250.0
+      },
+      "trajectory_file": "/home/Prometheus/Documents/ClaudeAccesible/outputs/opt_seesaw_or_20261202_004539/trajectory_discover.json"
+    }
+  ],
+  "reference_stock": {
+    "score": 3.9982294874336524,
+    "solved": true,
+    "table": "0111",
+    "min_margin": 0.9507,
+    "candidate": {
+      "k_toehold_bind": 5e-05,
+      "k_toehold_unbind": 26.0,
+      "k_threshold": 0.00205,
+      "c_gate_sum": 100.0,
+      "c_gate_out": 50.0,
+      "reporter_conc": 75.0,
+      "c_fuel": 100.0,
+      "c_threshold": 30.0
+    }
+  },
+  "baseline": {
+    "n": 40,
+    "hits": 3,
+    "hit_rate": 0.075,
+    "best_min_margin": 0.8874
+  },
+  "verdict": "PASS"
+}

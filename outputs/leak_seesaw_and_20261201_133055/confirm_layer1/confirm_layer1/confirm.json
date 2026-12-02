@@ -1,0 +1,75 @@
+{
+  "dir": "outputs/leak_seesaw_and_20261201_133055/confirm_layer1/confirm_layer1",
+  "python": {
+    "yout_00": 0.10583704385192967,
+    "yout_01": 0.8574318055260745,
+    "yout_10": 0.8574318055260757,
+    "yout_11": 46.32131915496073,
+    "yout_blank": 0.012049673385619436
+  },
+  "layer1": {
+    "finals": {
+      "yout_00": 0.10583684512898352,
+      "yout_01": 0.8574306411351338,
+      "yout_10": 0.8574306297014995,
+      "yout_11": 46.32129434141416,
+      "yout_blank": 0.012049673376916982
+    },
+    "notes": [],
+    "max_rel_diff_vs_python": 1.8600565776568494e-06
+  },
+  "layer2": {
+    "truth_table_ok": false,
+    "cases": [
+      {
+        "case": "00",
+        "expect": 0,
+        "y": null,
+        "logical": null,
+        "ok": false,
+        "notes": [
+          "no deterministic.tsv; sim dir has nothing (rc=-6) - see dsd.stderr.txt"
+        ]
+      },
+      {
+        "case": "01",
+        "expect": 0,
+        "y": null,
+        "logical": null,
+        "ok": false,
+        "notes": [
+          "no deterministic.tsv; sim dir has nothing (rc=-6) - see dsd.stderr.txt"
+        ]
+      },
+      {
+        "case": "10",
+        "expect": 0,
+        "y": null,
+        "logical": null,
+        "ok": false,
+        "notes": [
+          "no deterministic.tsv; sim dir has nothing (rc=-6) - see dsd.stderr.txt"
+        ]
+      },
+      {
+        "case": "11",
+        "expect": 1,
+        "y": null,
+        "logical": null,
+        "ok": false,
+        "notes": [
+          "no deterministic.tsv; sim dir has nothing (rc=-6) - see dsd.stderr.txt"
+        ]
+      }
+    ],
+    "python_without_leak": {
+      "yout_00": 0.09384939058720626,
+      "yout_01": 0.8459335180950337,
+      "yout_10": 0.8459335180950281,
+      "yout_11": 46.32127441072969,
+      "yout_blank": 0.0
+    },
+    "max_rel_diff_vs_python_without_leak": null,
+    "note": "designed network only; leak reactions are not in the Layer-2 model"
+  }
+}

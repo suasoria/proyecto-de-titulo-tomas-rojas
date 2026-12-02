@@ -1,0 +1,42 @@
+{
+  "circuit": "zhang_and_gate",
+  "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\zhang_and_gate_20260910_221415",
+  "timestamp": "20260910_221415",
+  "layers": {
+    "crn": {
+      "layer": "crn",
+      "ran": false,
+      "ok": false,
+      "notes": [
+        "no crn.wls - Layer 1 skipped"
+      ]
+    },
+    "dsd": {
+      "layer": "dsd",
+      "ran": true,
+      "ok": true,
+      "notes": [],
+      "seconds": 0.7,
+      "returncode": 0,
+      "produced_files": [
+        "deterministic.tsv"
+      ],
+      "trace_header": [
+        "Time",
+        "sp1",
+        "Gate"
+      ],
+      "finals": {
+        "sp1": 2.835786660934937,
+        "Gate": 0.329137571511193
+      },
+      "looks_continuous": true
+    }
+  },
+  "checks": {
+    "dsd_continuous": {
+      "ok": true
+    }
+  },
+  "verdict": "PASS"
+}

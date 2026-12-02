@@ -1,0 +1,252 @@
+{
+  "timestamp": "20261202_010004",
+  "work_dir": "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_or_20261202_010001",
+  "oracle": "seesaw_and/leak",
+  "args": {
+    "circuit": "seesaw_or",
+    "max_evals": 5,
+    "seed": 1,
+    "sigma": 0.15,
+    "tune": "sequences,toehold,concentrations",
+    "demo": "improve",
+    "baseline": 3,
+    "reference": null,
+    "margin_keep": 0.9,
+    "target_ratio": 0.5,
+    "kinetic_model": "barrier",
+    "backend": "python",
+    "attribute": false,
+    "keep_evals": false,
+    "no_confirm": true,
+    "compiled_fixture": false
+  },
+  "thermo": {
+    "engine": "NUPACK",
+    "version": "4.0.2.1",
+    "parameters": "dna04-nupack3",
+    "ensemble": "some-nupack3",
+    "temperature_c": 20.0,
+    "sodium_M": 0.05,
+    "magnesium_M": 0.0125,
+    "sodium_note": "0.05 M is NUPACK's lower limit, not a measured value",
+    "association_units": "mole fraction (NUPACK native)",
+    "prob_unpaired": {
+      "method": "adaptive suboptimal enumeration, midpoint of strict bounds",
+      "tolerance": 0.005,
+      "gap_start": 5.0,
+      "gap_step": 1.0,
+      "gap_max": 12.0,
+      "max_width_seen": 0.002153356043049781,
+      "unconverged": 0
+    }
+  },
+  "criteria_relaxations": [
+    "min_pair_diff 0.30 -> 0.27",
+    "max_common_run 5 -> 6"
+  ],
+  "phases": [
+    {
+      "phase": "control",
+      "algorithm": "random_search",
+      "seed": 9001,
+      "evaluations": 3,
+      "seconds": 0.8,
+      "solved": false,
+      "first_solved_at": null,
+      "n_feasible": 0,
+      "start_leak_ratio": 0.71928,
+      "start_feasible": false,
+      "best": null,
+      "trajectory_file": "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_or_20261202_010001/trajectory_control.json",
+      "feasible_rate": 0.0
+    },
+    {
+      "phase": "improve",
+      "algorithm": "hill_climb",
+      "seed": 1,
+      "evaluations": 5,
+      "seconds": 0.9,
+      "solved": false,
+      "first_solved_at": null,
+      "n_feasible": 3,
+      "start_leak_ratio": 1.0,
+      "start_feasible": true,
+      "best": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CATTCCTACATTTCA",
+        "X23": "CAAATCTTCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 75.0,
+        "c_fuel": 100.0,
+        "c_threshold": 30.0
+      },
+      "best_score": 0.045766197378616744,
+      "best_detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.42339,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9153
+          },
+          {
+            "case": "01",
+            "expect": 1,
+            "y": 49.93572,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.9871
+          },
+          {
+            "case": "10",
+            "expect": 1,
+            "y": 49.93572,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.9871
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.99996,
+            "logical": 1,
+            "ok": true,
+            "margin": 8.0
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.115,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.759,
+        "dG_thr": -7.977,
+        "access": 0.883,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 5e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 1e-09
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 1.0
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.178186,
+        "min_margin": 0.9153,
+        "table": "0111",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8238,
+          7.1832,
+          7.1832,
+          7.2
+        ],
+        "leak_ratio": 1.0,
+        "leak_decades_gained": 0.0
+      },
+      "trajectory_file": "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_or_20261202_010001/trajectory_improve.json"
+    }
+  ],
+  "reference": {
+    "candidate": {
+      "toe": "TCT",
+      "X5": "CACCACCAAACTTCA",
+      "X9": "CACCATCAAATAACA",
+      "X22": "CATTCCTACATTTCA",
+      "X23": "CAAATCTTCATCCCA",
+      "X48": "CATCACCACTATACA",
+      "c_gate_sum": 100.0,
+      "c_gate_out": 50.0,
+      "reporter_conc": 75.0,
+      "c_fuel": 100.0,
+      "c_threshold": 30.0
+    },
+    "leak_nM": 0.178186,
+    "min_margin": 0.9153,
+    "margin_floors": [
+      0.82377,
+      7.1831700000000005,
+      7.1831700000000005,
+      7.2
+    ],
+    "cases": [
+      {
+        "case": "00",
+        "expect": 0,
+        "y": 0.4234,
+        "logical": 0,
+        "ok": true,
+        "margin": 0.9153
+      },
+      {
+        "case": "01",
+        "expect": 1,
+        "y": 49.90633,
+        "logical": 1,
+        "ok": true,
+        "margin": 7.9813
+      },
+      {
+        "case": "10",
+        "expect": 1,
+        "y": 49.90633,
+        "logical": 1,
+        "ok": true,
+        "margin": 7.9813
+      },
+      {
+        "case": "11",
+        "expect": 1,
+        "y": 49.99988,
+        "logical": 1,
+        "ok": true,
+        "margin": 8.0
+      }
+    ],
+    "rates": {
+      "k_toehold_unbind": 26.0,
+      "k_toehold_bind": 5e-05,
+      "k_threshold": 0.00205
+    },
+    "k_leak": {
+      "fuel_gate_X23": 1e-09
+    }
+  },
+  "answer": {
+    "phase": "improve",
+    "candidate": {
+      "toe": "TCT",
+      "X5": "CACCACCAAACTTCA",
+      "X9": "CACCATCAAATAACA",
+      "X22": "CATTCCTACATTTCA",
+      "X23": "CAAATCTTCATCCCA",
+      "X48": "CATCACCACTATACA",
+      "c_gate_sum": 115.2660401058689,
+      "c_gate_out": 50.0,
+      "reporter_conc": 75.0,
+      "c_fuel": 100.0,
+      "c_threshold": 30.0
+    },
+    "leak_ratio": 1.0,
+    "min_margin": 0.9153
+  },
+  "proxy_sensitivity": {
+    "designs": 6,
+    "spearman": 0.058823529411764705,
+    "models": [
+      "barrier",
+      "plateau"
+    ]
+  },
+  "verdict": "FAIL"
+}

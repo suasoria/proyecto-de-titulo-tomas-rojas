@@ -1,0 +1,145 @@
+{
+  "circuit": "and",
+  "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\and_20260928_174826",
+  "timestamp": "20260928_174826",
+  "layers": {
+    "crn": {
+      "layer": "crn",
+      "ran": true,
+      "ok": true,
+      "notes": [],
+      "seconds": 1.2,
+      "returncode": 0,
+      "finals": {
+        "Yout": 0.9332370488895269,
+        "In1": 0.06518901572988324,
+        "In2": 0.06518901572988132
+      },
+      "trace_header": [
+        "Time",
+        "In1",
+        "In2",
+        "Yout"
+      ]
+    },
+    "dsd": {
+      "layer": "dsd",
+      "ran": true,
+      "ok": true,
+      "notes": [],
+      "seconds": 1.2,
+      "returncode": 0,
+      "produced_files": [
+        "deterministic.tsv"
+      ],
+      "trace_header": [
+        "Time",
+        "Input1",
+        "Input2",
+        "Output"
+      ],
+      "finals": {
+        "Input1": 0.06518905907594014,
+        "Input2": 0.06518905907592626,
+        "Output": 0.9332370516894622
+      },
+      "looks_continuous": true
+    }
+  },
+  "checks": {
+    "dsd_vs_reference": {
+      "ok": true,
+      "rtol": 0.05,
+      "atol": 0.03,
+      "columns": {
+        "Input1": {
+          "ok": true,
+          "max_abs": 2e-05,
+          "max_rel": 0.0002,
+          "actual_col": "Input1"
+        },
+        "Input2": {
+          "ok": true,
+          "max_abs": 2e-05,
+          "max_rel": 0.0002,
+          "actual_col": "Input2"
+        },
+        "Output": {
+          "ok": true,
+          "max_abs": 0.0,
+          "max_rel": 0.0,
+          "actual_col": "Output"
+        }
+      }
+    },
+    "crn_vs_reference": {
+      "ok": true,
+      "rtol": 0.02,
+      "atol": 0.01,
+      "columns": {
+        "Input1": {
+          "ok": true,
+          "max_abs": 0.00612,
+          "max_rel": 0.0087,
+          "actual_col": "In1"
+        },
+        "Input2": {
+          "ok": true,
+          "max_abs": 0.00612,
+          "max_rel": 0.0087,
+          "actual_col": "In2"
+        },
+        "Output": {
+          "ok": true,
+          "max_abs": 0.00629,
+          "max_rel": 0.0228,
+          "actual_col": "Yout"
+        }
+      }
+    },
+    "dsd_truth_table": {
+      "ok": true,
+      "detail": {
+        "Output": {
+          "want": ">=0.5",
+          "got": 0.9332,
+          "ok": true
+        },
+        "Input1": {
+          "want": "<=0.5",
+          "got": 0.0652,
+          "ok": true
+        }
+      }
+    },
+    "crn_truth_table": {
+      "ok": true,
+      "detail": {
+        "Yout": {
+          "want": ">=0.5",
+          "got": 0.9332,
+          "ok": true
+        },
+        "In1": {
+          "want": "<=0.5",
+          "got": 0.0652,
+          "ok": true
+        }
+      }
+    },
+    "dsd_continuous": {
+      "ok": true
+    }
+  },
+  "verdict": "PASS",
+  "reference": {
+    "path": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\circuits\\and\\expected.tsv",
+    "rows": 1001,
+    "columns": [
+      "Time",
+      "Input1",
+      "Input2",
+      "Output"
+    ]
+  }
+}

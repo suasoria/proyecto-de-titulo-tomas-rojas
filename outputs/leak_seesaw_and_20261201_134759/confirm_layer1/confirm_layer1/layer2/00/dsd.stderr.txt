@@ -1,0 +1,11 @@
+Unhandled exception. System.IO.DirectoryNotFoundException: Could not find a part of the path '/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_134759/confirm_layer1/confirm_layer1/layer2/00/outputs/leak_seesaw_and_20261201_134759/confirm_layer1/confirm_layer1/layer2/00/dsd.dna'.
+   at Interop.ThrowExceptionForIoErrno(ErrorInfo errorInfo, String path, Boolean isDirError)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String path, OpenFlags flags, Int32 mode, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, UnixFileMode openPermissions, Int64& fileLength, UnixFileMode& filePermissions, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, Int64 preallocationSize)
+   at System.IO.StreamReader.ValidateArgsAndOpenPath(String path, Int32 bufferSize)
+   at System.IO.File.ReadAllText(String path, Encoding encoding)
+   at Microsoft.Research.CliLibrary.Io.read_file(String file_name) in C:\Users\Tom\crn-engine\CRNEngine\CliLibrary\io.fs:line 28
+   at Microsoft.Research.CliLibrary.Program.string_of_file(String s) in C:\Users\Tom\crn-engine\CRNEngine\CliLibrary\program.fs:line 15
+   at Microsoft.Research.DSD.Classic.main(String[] args) in C:\Users\Tom\crn-engine\ClassicDSD\ClassicDSDCLI\Program.fs:line 50

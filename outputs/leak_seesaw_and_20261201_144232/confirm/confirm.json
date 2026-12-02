@@ -1,0 +1,60 @@
+{
+  "dir": "/home/Prometheus/Documents/ClaudeAccesible/outputs/leak_seesaw_and_20261201_144232/confirm",
+  "python": {
+    "yout_00": 0.1512420253116937,
+    "yout_01": 0.883569978997634,
+    "yout_10": 0.8835699789976357,
+    "yout_11": 46.83332314265221,
+    "yout_blank": 0.04890699598914447
+  },
+  "layer1": {
+    "ran": false,
+    "why": "wolframscript not found"
+  },
+  "layer2": {
+    "truth_table_ok": true,
+    "cases": [
+      {
+        "case": "00",
+        "expect": 0,
+        "y": 0.10256440654184325,
+        "logical": 0,
+        "ok": true,
+        "notes": []
+      },
+      {
+        "case": "01",
+        "expect": 0,
+        "y": 0.8365157204592041,
+        "logical": 0,
+        "ok": true,
+        "notes": []
+      },
+      {
+        "case": "10",
+        "expect": 0,
+        "y": 0.8365157204592037,
+        "logical": 0,
+        "ok": true,
+        "notes": []
+      },
+      {
+        "case": "11",
+        "expect": 1,
+        "y": 46.83312719569829,
+        "logical": 1,
+        "ok": true,
+        "notes": []
+      }
+    ],
+    "python_without_leak": {
+      "yout_00": 0.1025645744876709,
+      "yout_01": 0.836516821094504,
+      "yout_10": 0.8365168210945045,
+      "yout_11": 46.833155478724656,
+      "yout_blank": 0.0
+    },
+    "max_rel_diff_vs_python_without_leak": 1.6216532388463473e-06,
+    "note": "designed network only; leak reactions are not in the Layer-2 model"
+  }
+}

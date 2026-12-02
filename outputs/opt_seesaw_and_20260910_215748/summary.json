@@ -1,0 +1,105 @@
+{
+  "timestamp": "20260910_215751",
+  "work_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_215748",
+  "oracle": "seesaw_and/crn_truth_table",
+  "args": {
+    "demo": "both",
+    "max_evals": 200,
+    "seed": 1,
+    "sigma": 0.15,
+    "polish": true,
+    "polish_evals": 25,
+    "patience": 30
+  },
+  "phases": [
+    {
+      "phase": "recover",
+      "algorithm": "hill_climb",
+      "seed": 1,
+      "evaluations": 200,
+      "seconds": 247.7,
+      "solved": false,
+      "start_score": -11.200000000000047,
+      "start_table": "1111",
+      "best_score": 0.91215931623106,
+      "best_table": "0000",
+      "best_min_margin": -1.9065,
+      "best": {
+        "k_toehold_bind": 2.2486912743268125e-06,
+        "k_toehold_unbind": 37.80906414074034,
+        "k_threshold": 0.0005010443849422376,
+        "c_gate_sum": 247.12733368631513,
+        "c_gate_out": 193.70408249923403,
+        "reporter_conc": 244.34608006864903,
+        "c_fuel": 175.321565047053,
+        "c_threshold": 136.226656417666
+      },
+      "trajectory_file": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_215748\\trajectory_recover.json"
+    },
+    {
+      "phase": "discover",
+      "algorithm": "anneal",
+      "seed": 1,
+      "evaluations": 147,
+      "seconds": 184.6,
+      "solved": true,
+      "start_score": 0.8998937677845116,
+      "start_table": "0000",
+      "best_score": 2.972882274077848,
+      "best_table": "0001",
+      "best_min_margin": 0.3137,
+      "best": {
+        "k_toehold_bind": 7.95247835520005e-06,
+        "k_toehold_unbind": 132.62304531392783,
+        "k_threshold": 0.0003126511508249509,
+        "c_gate_sum": 147.97698418745895,
+        "c_gate_out": 64.0299035361795,
+        "reporter_conc": 39.08479551869337,
+        "c_fuel": 0.0,
+        "c_threshold": 76.02059399852777
+      },
+      "trajectory_file": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_215748\\trajectory_discover.json"
+    },
+    {
+      "phase": "polish",
+      "algorithm": "hill_climb",
+      "seed": 101,
+      "evaluations": 25,
+      "seconds": 32.0,
+      "solved": true,
+      "start_score": 2.972882274077848,
+      "start_table": "0001",
+      "best_score": 3.7010439641454873,
+      "best_table": "0001",
+      "best_min_margin": 0.8394,
+      "best": {
+        "k_toehold_bind": 7.95247835520005e-06,
+        "k_toehold_unbind": 132.62304531392783,
+        "k_threshold": 0.0005186960914429876,
+        "c_gate_sum": 188.8598026264808,
+        "c_gate_out": 81.571403665475,
+        "reporter_conc": 33.67747051039753,
+        "c_fuel": 0.0,
+        "c_threshold": 67.54334727594974
+      },
+      "trajectory_file": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_215748\\trajectory_polish.json"
+    }
+  ],
+  "reference_stock": {
+    "score": 3.5852027117093925,
+    "solved": true,
+    "table": "0001",
+    "min_margin": 0.7841,
+    "candidate": {
+      "k_toehold_bind": 5e-05,
+      "k_toehold_unbind": 26.0,
+      "k_threshold": 0.00205,
+      "c_gate_sum": 100.0,
+      "c_gate_out": 50.0,
+      "reporter_conc": 75.0,
+      "c_fuel": 100.0,
+      "c_threshold": 60.0
+    }
+  },
+  "verdict": "FAIL"
+}

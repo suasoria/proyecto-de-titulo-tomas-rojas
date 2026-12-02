@@ -1,0 +1,36 @@
+{
+  "description": "Sequence-level description of circuits/seesaw_and for the leak oracle (suasor.oracles.seesaw_leak). dsd.dna stays the single source of the sequences; this file only says which dsd.dna domains make up each wire, which wires the search may change, and which compiled species take part in each leak route.",
+  "temperature_c": 20.0,
+  "toehold_domain": "t",
+  "wires": {
+    "X5":  ["S5L", "S5", "S5R"],
+    "X9":  ["S9L", "S9", "S9R"],
+    "X22": ["S22L", "S22", "S22R"],
+    "X23": ["S23L", "S23", "S23R"],
+    "X48": ["S48L", "S48", "S48R"],
+    "F":   ["fL", "f", "fR"]
+  },
+  "searchable_wires": ["X5", "X9", "X22", "X23", "X48"],
+  "_note_F": "F is the fuel's free domain (poly-T in the published model). It is not a designed recognition domain, breaks the run-length criterion by construction and is left fixed.",
+  "clamp": {"five_prime": "CA", "three_prime": "CA"},
+  "toehold_contexts": [
+    {"incoming_left": "X5",  "node": "X22", "bound_right": "X23"},
+    {"incoming_left": "X9",  "node": "X22", "bound_right": "X23"},
+    {"incoming_left": "X22", "node": "X23", "bound_right": "X48"}
+  ],
+  "threshold": {"incoming_left": "X22", "node": "X23", "extension_nt": 4},
+  "signal_strands": [["X5", "X22"], ["X9", "X22"], ["X22", "X23"], ["X23", "X48"], ["X23", "F"]],
+  "leak_routes": [
+    {
+      "name": "fuel_gate_X23",
+      "kind": "fuel-gate",
+      "node": "X23",
+      "bound_right": "X48",
+      "invader_right": "F",
+      "gate_species": "gateLU1",
+      "invader_species": "signalU2"
+    }
+  ],
+  "k_leak_ref_per_nM_s": 1e-9,
+  "_note_k_leak_ref": "1 /M/s, the fitted fuel-gate leak constant of Qian & Winfree 2011 (Table 3.1 of the Informe de Avance). dsd.dna carries `directive leak 1E-08` (10 /M/s), inherited from the Visual DSD example file and never used by the compiled network, because `directive leaks` is off. The submitted documents take precedence, so 1e-9 is the reference here."
+}

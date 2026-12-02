@@ -1,0 +1,51 @@
+{
+  "description": "2-input seesaw AND gate, Qian & Winfree 2011 seesaw motif. Preamble + macros in dsd.dna are verbatim from the repo's 4-bit square-root circuit model; the top-level process is a minimal standalone AND (summation node X22, threshold 1.2x, output node X48, reporter fluor 'yout'). @@A@@ / @@B@@ are substituted with OFF or ON per case.",
+  "template_vars": [
+    "A",
+    "B"
+  ],
+  "cases": [
+    {
+      "name": "00",
+      "subs": {
+        "A": "OFF",
+        "B": "OFF"
+      },
+      "expect": 0
+    },
+    {
+      "name": "01",
+      "subs": {
+        "A": "OFF",
+        "B": "ON"
+      },
+      "expect": 0
+    },
+    {
+      "name": "10",
+      "subs": {
+        "A": "ON",
+        "B": "OFF"
+      },
+      "expect": 0
+    },
+    {
+      "name": "11",
+      "subs": {
+        "A": "ON",
+        "B": "ON"
+      },
+      "expect": 1
+    }
+  ],
+  "output_col": null,
+  "high": 10.0,
+  "low": 5.0,
+  "crn_from_dsd": true,
+  "crn_gates": true,
+  "_note_crn_gates": "Layer 1 is auto-derived from the compiled network (--text) as a cross-check. SUPERSEDED 2026-09-10 (SUA-27): the previous note here claimed NDSolve (CRNSimulator) and Oslo (ClassicDSD) disagreed on this stiff seesaw system (CRN ~29 vs DSD ~1 for the single-input cases). That was not a solver disagreement - it was a rate-literal bug in the derivation. ClassicDSD --text emits .NET floats like '5E-05', and 'E' is Euler's number in Wolfram, so '5E-05' evaluated to 5*E - 5 = 8.5914: every derived toehold rate was ~172,000x too large. With runners.rate_to_wolfram() emitting '5*^-5' the two layers agree to 5 decimal places on all four cases (0.11103 / 1.07949 / 1.07949 / 49.79653). crn_gates is still false here so the recorded verdict stays comparable with earlier runs; it can now be set true - Layer 1 passes this truth table on its own.",
+  "final": 36000,
+  "cross_layer_rtol": 0.001,
+  "cross_layer_atol": 0.001,
+  "_note_crn_gates_2026_11_13": "crn_gates set to true (remaining-work item 3 of the Informe de Avance): Layer 1 now gates the verdict, both through its own truth table and through the cross_layer check, which requires |dsd - crn| <= cross_layer_atol nM or <= cross_layer_rtol relative on every case. The recorded runs of 2026-09-28 agree to 5 decimal places, far inside these tolerances. If Layer 1 cannot run at all the verdict is FAIL (check layer1_ran) unless \"require_layer1\": false is set here or passed to run_circuit(). To restore the old behaviour set crn_gates back to false."
+}

@@ -1,0 +1,3912 @@
+{
+  "algorithm": "hill_climb",
+  "oracle": "seesaw_and/leak",
+  "seed": 1,
+  "space": [
+    {
+      "name": "toe",
+      "type": "seq",
+      "length": 3,
+      "alphabet": "ACT",
+      "fixed": [],
+      "unit": ""
+    },
+    {
+      "name": "X5",
+      "type": "seq",
+      "length": 15,
+      "alphabet": "ACT",
+      "fixed": [
+        [
+          0,
+          "C"
+        ],
+        [
+          1,
+          "A"
+        ],
+        [
+          13,
+          "C"
+        ],
+        [
+          14,
+          "A"
+        ]
+      ],
+      "unit": ""
+    },
+    {
+      "name": "X9",
+      "type": "seq",
+      "length": 15,
+      "alphabet": "ACT",
+      "fixed": [
+        [
+          0,
+          "C"
+        ],
+        [
+          1,
+          "A"
+        ],
+        [
+          13,
+          "C"
+        ],
+        [
+          14,
+          "A"
+        ]
+      ],
+      "unit": ""
+    },
+    {
+      "name": "X22",
+      "type": "seq",
+      "length": 15,
+      "alphabet": "ACT",
+      "fixed": [
+        [
+          0,
+          "C"
+        ],
+        [
+          1,
+          "A"
+        ],
+        [
+          13,
+          "C"
+        ],
+        [
+          14,
+          "A"
+        ]
+      ],
+      "unit": ""
+    },
+    {
+      "name": "X23",
+      "type": "seq",
+      "length": 15,
+      "alphabet": "ACT",
+      "fixed": [
+        [
+          0,
+          "C"
+        ],
+        [
+          1,
+          "A"
+        ],
+        [
+          13,
+          "C"
+        ],
+        [
+          14,
+          "A"
+        ]
+      ],
+      "unit": ""
+    },
+    {
+      "name": "X48",
+      "type": "seq",
+      "length": 15,
+      "alphabet": "ACT",
+      "fixed": [
+        [
+          0,
+          "C"
+        ],
+        [
+          1,
+          "A"
+        ],
+        [
+          13,
+          "C"
+        ],
+        [
+          14,
+          "A"
+        ]
+      ],
+      "unit": ""
+    },
+    {
+      "name": "c_gate_sum",
+      "type": "real",
+      "low": 10.0,
+      "high": 250.0,
+      "log": false,
+      "unit": "nM"
+    },
+    {
+      "name": "c_gate_out",
+      "type": "real",
+      "low": 10.0,
+      "high": 250.0,
+      "log": false,
+      "unit": "nM"
+    },
+    {
+      "name": "reporter_conc",
+      "type": "real",
+      "low": 10.0,
+      "high": 250.0,
+      "log": false,
+      "unit": "nM"
+    },
+    {
+      "name": "c_fuel",
+      "type": "real",
+      "low": 0.0,
+      "high": 250.0,
+      "log": false,
+      "unit": "nM"
+    },
+    {
+      "name": "c_threshold",
+      "type": "real",
+      "low": 5.0,
+      "high": 250.0,
+      "log": false,
+      "unit": "nM"
+    }
+  ],
+  "solved": false,
+  "first_solved_at": null,
+  "seconds": 5.6,
+  "evaluations": 40,
+  "best": {
+    "toe": "ACT",
+    "X5": "CACCACCAAACTTCA",
+    "X9": "CACCATCAAATAACA",
+    "X22": "CAATCCCACATCTCA",
+    "X23": "CAAATCTCCATCCCA",
+    "X48": "CATCACCACTATACA",
+    "c_gate_sum": 125.69904291203937,
+    "c_gate_out": 50.0,
+    "reporter_conc": 49.88193447050037,
+    "c_fuel": 86.75109693386673,
+    "c_threshold": 71.08837940332057
+  },
+  "best_score": 0.16113954468512387,
+  "best_detail": {
+    "cases": [
+      {
+        "case": "00",
+        "expect": 0,
+        "y": 0.22246,
+        "logical": 0,
+        "ok": true,
+        "margin": 0.9555
+      },
+      {
+        "case": "01",
+        "expect": 0,
+        "y": 0.82844,
+        "logical": 0,
+        "ok": true,
+        "margin": 0.8343
+      },
+      {
+        "case": "10",
+        "expect": 0,
+        "y": 0.82844,
+        "logical": 0,
+        "ok": true,
+        "margin": 0.8343
+      },
+      {
+        "case": "11",
+        "expect": 1,
+        "y": 47.10758,
+        "logical": 1,
+        "ok": true,
+        "margin": 7.4215
+      }
+    ],
+    "run_dir": null,
+    "seconds": 0.137,
+    "notes": [],
+    "backend": "python",
+    "toe": "ACT",
+    "dG_toe": -3.05,
+    "dG_thr": -9.83,
+    "access": 0.7704,
+    "rates": {
+      "k_toehold_unbind": 19.7557,
+      "k_toehold_bind": 4.73735e-05,
+      "k_threshold": 0.00205
+    },
+    "k_leak": {
+      "fuel_gate_X23": 8.7898e-10
+    },
+    "k_leak_ratio": {
+      "fuel_gate_X23": 0.879
+    },
+    "criteria_violations": [],
+    "leak_nM": 0.135347,
+    "min_margin": 0.8343,
+    "table": "0001",
+    "table_ok": true,
+    "feasible": true,
+    "margin_floors": [
+      0.8481,
+      0.6746,
+      0.6746,
+      7.1635
+    ],
+    "leak_ratio": 0.75958,
+    "leak_decades_gained": 0.1194
+  },
+  "solution": null,
+  "solution_score": null,
+  "solution_detail": null,
+  "steps": [
+    {
+      "i": 0,
+      "kind": "start",
+      "score": 0.03748016694269884,
+      "solved": false,
+      "accepted": true,
+      "best_score": 0.03748016694269884,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CATTCCTACATTTCA",
+        "X23": "CAAATCTTCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 100.0,
+        "c_gate_out": 50.0,
+        "reporter_conc": 75.0,
+        "c_fuel": 100.0,
+        "c_threshold": 60.0
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.28862,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9423
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.252,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7496
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.252,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7496
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.79698,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.9594
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.134,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8131,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 5e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 1e-09
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 1.0
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.178186,
+        "min_margin": 0.7496,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 1.0,
+        "leak_decades_gained": 0.0
+      }
+    },
+    {
+      "i": 1,
+      "kind": "step",
+      "score": -279.87712191006574,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.03748016694269884,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CATTCCTACATTTCA",
+        "X23": "CAAATCTTCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 100.0,
+        "c_gate_out": 50.0,
+        "reporter_conc": 75.0,
+        "c_fuel": 100.0,
+        "c_threshold": 41.649814004374676
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.34439,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9311
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 46.59608,
+            "logical": 1,
+            "ok": false,
+            "margin": -8.3192
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 46.59608,
+            "logical": 1,
+            "ok": false,
+            "margin": -8.3192
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.99782,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.9996
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.139,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8131,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 5e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 1e-09
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 1.0
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.178186,
+        "min_margin": -8.3192,
+        "table": "0111",
+        "table_ok": false,
+        "feasible": false,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 1.0,
+        "leak_decades_gained": 0.0
+      }
+    },
+    {
+      "i": 2,
+      "kind": "step",
+      "score": 0.03748210516292728,
+      "solved": false,
+      "accepted": true,
+      "best_score": 0.03748210516292728,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CATTCCTACATTTCA",
+        "X23": "CAAATCTTCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 75.0,
+        "c_fuel": 100.0,
+        "c_threshold": 60.0
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.28862,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9423
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.2518,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7496
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.2518,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7496
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.93005,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.986
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.133,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8131,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 5e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 1e-09
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 1.0
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.178186,
+        "min_margin": 0.7496,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 1.0,
+        "leak_decades_gained": 0.0
+      }
+    },
+    {
+      "i": 3,
+      "kind": "step",
+      "score": -109.49890330222956,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.03748210516292728,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TAT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CATTCCTACATTTCA",
+        "X23": "CAAATCTTCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 75.0,
+        "c_fuel": 100.0,
+        "c_threshold": 60.0
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.59711,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8806
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 4.00153,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.1997
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 4.00153,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.1997
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 48.26404,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.6528
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.1,
+        "notes": [],
+        "backend": "python",
+        "toe": "TAT",
+        "dG_toe": -1.73,
+        "dG_thr": -7.65,
+        "access": 0.4065,
+        "rates": {
+          "k_toehold_unbind": 190.442,
+          "k_toehold_bind": 2.49941e-05,
+          "k_threshold": 0.000279876
+        },
+        "k_leak": {
+          "fuel_gate_X23": 1.09917e-09
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 1.0992
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.194344,
+        "min_margin": 0.1997,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": false,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 1.0907,
+        "leak_decades_gained": -0.0377
+      }
+    },
+    {
+      "i": 4,
+      "kind": "step",
+      "score": 0.03748210516292728,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.03748210516292728,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CAACACCAAACTACA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CATTCCTACATTTCA",
+        "X23": "CAAATCTTCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 75.0,
+        "c_fuel": 100.0,
+        "c_threshold": 60.0
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.28862,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9423
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.2518,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7496
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.2518,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7496
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.93005,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.986
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.133,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8131,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 5e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 1e-09
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 1.0
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.178186,
+        "min_margin": 0.7496,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 1.0,
+        "leak_decades_gained": 0.0
+      }
+    },
+    {
+      "i": 5,
+      "kind": "step",
+      "score": -293.44926097534386,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.03748210516292728,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CATTCCTACCCTTCA",
+        "X23": "CAAATCTTCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 109.86828233882996,
+        "c_gate_out": 50.0,
+        "reporter_conc": 75.0,
+        "c_fuel": 100.0,
+        "c_threshold": 23.961429993645304
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.59991,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.88
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 49.98912,
+            "logical": 1,
+            "ok": false,
+            "margin": -8.9978
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 49.98912,
+            "logical": 1,
+            "ok": false,
+            "margin": -8.9978
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.99999,
+            "logical": 1,
+            "ok": true,
+            "margin": 8.0
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.138,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.66,
+        "access": 0.8131,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 5e-05,
+          "k_threshold": 0.00158463
+        },
+        "k_leak": {
+          "fuel_gate_X23": 1e-09
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 1.0
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.178186,
+        "min_margin": -8.9978,
+        "table": "0111",
+        "table_ok": false,
+        "feasible": false,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 1.0,
+        "leak_decades_gained": 0.0
+      }
+    },
+    {
+      "i": 6,
+      "kind": "step",
+      "score": 0.03748210516292901,
+      "solved": false,
+      "accepted": true,
+      "best_score": 0.03748210516292901,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTTCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 75.0,
+        "c_fuel": 100.0,
+        "c_threshold": 60.0
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.28862,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9423
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.2518,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7496
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.2518,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7496
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.93005,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.986
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.132,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8131,
+        "rates": {
+          "k_toehold_unbind": 26.0001,
+          "k_toehold_bind": 5e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 1e-09
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 1.0
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.178186,
+        "min_margin": 0.7496,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 1.0,
+        "leak_decades_gained": 0.0
+      }
+    },
+    {
+      "i": 7,
+      "kind": "step",
+      "score": 0.08020896792638764,
+      "solved": false,
+      "accepted": true,
+      "best_score": 0.08020896792638764,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 75.0,
+        "c_fuel": 100.0,
+        "c_threshold": 60.0
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.27166,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9457
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.23193,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7536
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.23193,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7536
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.9284,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.9857
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.133,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8102,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 4.98216e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 9.06513e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.9065
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.161564,
+        "min_margin": 0.7536,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.90672,
+        "leak_decades_gained": 0.0425
+      }
+    },
+    {
+      "i": 8,
+      "kind": "step",
+      "score": 0.0836257812231771,
+      "solved": false,
+      "accepted": true,
+      "best_score": 0.0836257812231771,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 75.0,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.25313,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9494
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.89024,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.822
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.89024,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.822
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 48.97824,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.7956
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.133,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8102,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 4.98216e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 9.06513e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.9065
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.161564,
+        "min_margin": 0.822,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.90672,
+        "leak_decades_gained": 0.0425
+      }
+    },
+    {
+      "i": 9,
+      "kind": "step",
+      "score": -0.11017535689230704,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.0836257812231771,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 110.20316028997581,
+        "c_gate_out": 77.35899794789195,
+        "reporter_conc": 66.91052658695459,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.39116,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9218
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.37535,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7249
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.37535,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7249
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 66.29596,
+            "logical": 1,
+            "ok": true,
+            "margin": 11.2592
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.134,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8102,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 4.98216e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 9.06513e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.9065
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.249629,
+        "min_margin": 0.7249,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 1.4009,
+        "leak_decades_gained": -0.1464
+      }
+    },
+    {
+      "i": 10,
+      "kind": "step",
+      "score": 0.08362471501728752,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.0836257812231771,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 98.12050453485806,
+        "c_gate_out": 50.0,
+        "reporter_conc": 75.0,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.25313,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9494
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.89035,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8219
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.89035,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8219
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 47.18724,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.4374
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.135,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8102,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 4.98216e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 9.06513e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.9065
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.161564,
+        "min_margin": 0.8219,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.90672,
+        "leak_decades_gained": 0.0425
+      }
+    },
+    {
+      "i": 11,
+      "kind": "step",
+      "score": -107.84337962949303,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.0836257812231771,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 75.0,
+        "c_fuel": 100.0,
+        "c_threshold": 80.49623811858967
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.24169,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9517
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.74453,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8511
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.74453,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8511
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 41.89561,
+            "logical": 1,
+            "ok": true,
+            "margin": 6.3791
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.132,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8102,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 4.98216e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 9.06513e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.9065
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.161564,
+        "min_margin": 0.8511,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": false,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.90672,
+        "leak_decades_gained": 0.0425
+      }
+    },
+    {
+      "i": 12,
+      "kind": "step",
+      "score": -150.53621730076088,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.0836257812231771,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCTCCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 20.71210024544737,
+        "reporter_conc": 75.0,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.10493,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.979
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.36926,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9261
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.36926,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9261
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 20.54919,
+            "logical": 1,
+            "ok": true,
+            "margin": 2.1098
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.132,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8102,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 4.98216e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 9.06513e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.9065
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.066959,
+        "min_margin": 0.9261,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": false,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.37578,
+        "leak_decades_gained": 0.4251
+      }
+    },
+    {
+      "i": 13,
+      "kind": "step",
+      "score": 0.08233816645700483,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.0836257812231771,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAAACTCCATCACA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 75.0,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.25502,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.949
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.90214,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8196
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.90214,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8196
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.039,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.8078
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.132,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8231,
+        "rates": {
+          "k_toehold_unbind": 26.0001,
+          "k_toehold_bind": 5.06122e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 9.08856e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.9089
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.162,
+        "min_margin": 0.8196,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.90916,
+        "leak_decades_gained": 0.0414
+      }
+    },
+    {
+      "i": 14,
+      "kind": "step",
+      "score": -0.023944223583504197,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.0836257812231771,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCATATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 100.09696595457521,
+        "c_fuel": 127.79171622793763,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.29825,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9404
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.93504,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.813
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.93504,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.813
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.33274,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.8665
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.133,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8102,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 4.98216e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 9.06513e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.9065
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.20676,
+        "min_margin": 0.813,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 1.1604,
+        "leak_decades_gained": -0.0646
+      }
+    },
+    {
+      "i": 15,
+      "kind": "step",
+      "score": 0.08398436940817153,
+      "solved": false,
+      "accepted": true,
+      "best_score": 0.08398436940817153,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 67.60754487216268,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.253,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9494
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.89004,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.822
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.89004,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.822
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 48.87952,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.7759
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.132,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8102,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 4.98216e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 9.06513e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.9065
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.161432,
+        "min_margin": 0.822,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.90597,
+        "leak_decades_gained": 0.0429
+      }
+    },
+    {
+      "i": 16,
+      "kind": "step",
+      "score": 0.08398287088579334,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.08398436940817153,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACTTTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 93.51496632011688,
+        "c_gate_out": 50.0,
+        "reporter_conc": 67.60754487216268,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.253,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9494
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.89019,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.822
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.89019,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.822
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 45.88124,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.1762
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.134,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8102,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 4.98216e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 9.06513e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.9065
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.161432,
+        "min_margin": 0.822,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.90597,
+        "leak_decades_gained": 0.0429
+      }
+    },
+    {
+      "i": 17,
+      "kind": "step",
+      "score": -111.31680651379752,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.08398436940817153,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 40.788349513642046,
+        "reporter_conc": 67.60754487216268,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.20643,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9587
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.72638,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8547
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.72638,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8547
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 40.1589,
+            "logical": 1,
+            "ok": true,
+            "margin": 6.0318
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.132,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8102,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 4.98216e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 9.06513e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.9065
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.131711,
+        "min_margin": 0.8547,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": false,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.73918,
+        "leak_decades_gained": 0.1313
+      }
+    },
+    {
+      "i": 18,
+      "kind": "step",
+      "score": 0.08359523835420925,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.08398436940817153,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACAAAACA",
+        "c_gate_sum": 151.60950812977944,
+        "c_gate_out": 50.0,
+        "reporter_conc": 67.60754487216268,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.25638,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9487
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.91624,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8168
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.91624,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8168
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.71799,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.9436
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.129,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8398,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 5.16402e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 9.06513e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.9065
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.161479,
+        "min_margin": 0.8168,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.90624,
+        "leak_decades_gained": 0.0428
+      }
+    },
+    {
+      "i": 19,
+      "kind": "step",
+      "score": 0.0625315881375418,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.08398436940817153,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 67.93324943772103,
+        "c_fuel": 105.04871924835585,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.26112,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9478
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.8981,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8204
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.8981,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8204
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 48.95572,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.7911
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.132,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8102,
+        "rates": {
+          "k_toehold_unbind": 26.0,
+          "k_toehold_bind": 4.98216e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 9.06513e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.9065
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.169575,
+        "min_margin": 0.8204,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.95167,
+        "leak_decades_gained": 0.0215
+      }
+    },
+    {
+      "i": 20,
+      "kind": "step",
+      "score": 0.07010324005696156,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.08398436940817153,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "TCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCACA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 67.60754487216268,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.25803,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9484
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.89371,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8213
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.89371,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8213
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 48.87115,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.7742
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.132,
+        "notes": [],
+        "backend": "python",
+        "toe": "TCT",
+        "dG_toe": -2.89,
+        "dG_thr": -8.81,
+        "access": 0.8086,
+        "rates": {
+          "k_toehold_unbind": 26.0001,
+          "k_toehold_bind": 4.97216e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 9.35967e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.936
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.166661,
+        "min_margin": 0.8213,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.93532,
+        "leak_decades_gained": 0.029
+      }
+    },
+    {
+      "i": 21,
+      "kind": "step",
+      "score": 0.1323763928916311,
+      "solved": false,
+      "accepted": true,
+      "best_score": 0.1323763928916311,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "CCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 67.60754487216268,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.25134,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9497
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.9967,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8007
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.9967,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8007
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.4061,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.8812
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.145,
+        "notes": [],
+        "backend": "python",
+        "toe": "CCT",
+        "dG_toe": -4.25,
+        "dG_thr": -9.84,
+        "access": 0.949,
+        "rates": {
+          "k_toehold_unbind": 2.51816,
+          "k_toehold_bind": 5.83569e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.07741e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.8077
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.144056,
+        "min_margin": 0.8007,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.80846,
+        "leak_decades_gained": 0.0923
+      }
+    },
+    {
+      "i": 22,
+      "kind": "step",
+      "score": 0.1323763928916311,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.1323763928916311,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "CCT",
+        "X5": "CACCACCTAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 67.60754487216268,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.25134,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9497
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.9967,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8007
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.9967,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8007
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.4061,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.8812
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.144,
+        "notes": [],
+        "backend": "python",
+        "toe": "CCT",
+        "dG_toe": -4.25,
+        "dG_thr": -9.84,
+        "access": 0.949,
+        "rates": {
+          "k_toehold_unbind": 2.51816,
+          "k_toehold_bind": 5.83569e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.07741e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.8077
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.144056,
+        "min_margin": 0.8007,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.80846,
+        "leak_decades_gained": 0.0923
+      }
+    },
+    {
+      "i": 23,
+      "kind": "step",
+      "score": 0.13217139455229748,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.1323763928916311,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "CCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCTTCAAACAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 67.60754487216268,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.25327,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9493
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.0118,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7976
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.0118,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7976
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.45048,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.8901
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.143,
+        "notes": [],
+        "backend": "python",
+        "toe": "CCT",
+        "dG_toe": -4.25,
+        "dG_thr": -9.84,
+        "access": 0.966,
+        "rates": {
+          "k_toehold_unbind": 2.51816,
+          "k_toehold_bind": 5.93994e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.07741e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.8077
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.144074,
+        "min_margin": 0.7976,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.80856,
+        "leak_decades_gained": 0.0923
+      }
+    },
+    {
+      "i": 24,
+      "kind": "step",
+      "score": 0.1323763928916311,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.1323763928916311,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "CCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATTACCACAATACA",
+        "c_gate_sum": 115.2660401058689,
+        "c_gate_out": 50.0,
+        "reporter_conc": 67.60754487216268,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.25134,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9497
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.9967,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8007
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.9967,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8007
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.4061,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.8812
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.144,
+        "notes": [],
+        "backend": "python",
+        "toe": "CCT",
+        "dG_toe": -4.25,
+        "dG_thr": -9.84,
+        "access": 0.949,
+        "rates": {
+          "k_toehold_unbind": 2.51816,
+          "k_toehold_bind": 5.83569e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.07741e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.8077
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.144056,
+        "min_margin": 0.8007,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.80846,
+        "leak_decades_gained": 0.0923
+      }
+    },
+    {
+      "i": 25,
+      "kind": "step",
+      "score": 0.13237723187488043,
+      "solved": false,
+      "accepted": true,
+      "best_score": 0.13237723187488043,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "CCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 125.69904291203937,
+        "c_gate_out": 50.0,
+        "reporter_conc": 67.60754487216268,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.25134,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9497
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.99662,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8007
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.99662,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8007
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.63987,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.928
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.141,
+        "notes": [],
+        "backend": "python",
+        "toe": "CCT",
+        "dG_toe": -4.25,
+        "dG_thr": -9.84,
+        "access": 0.949,
+        "rates": {
+          "k_toehold_unbind": 2.51816,
+          "k_toehold_bind": 5.83569e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.07741e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.8077
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.144056,
+        "min_margin": 0.8007,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.80846,
+        "leak_decades_gained": 0.0923
+      }
+    },
+    {
+      "i": 26,
+      "kind": "step",
+      "score": 0.11309532613157566,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.13237723187488043,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "CCT",
+        "X5": "CAACACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CATATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 125.69904291203937,
+        "c_gate_out": 50.0,
+        "reporter_conc": 67.60754487216268,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.25784,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9484
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.00297,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7994
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.00297,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7994
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.6399,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.928
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.142,
+        "notes": [],
+        "backend": "python",
+        "toe": "CCT",
+        "dG_toe": -4.25,
+        "dG_thr": -9.84,
+        "access": 0.949,
+        "rates": {
+          "k_toehold_unbind": 2.51816,
+          "k_toehold_bind": 5.83569e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.44371e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.8444
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.150574,
+        "min_margin": 0.7994,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.84504,
+        "leak_decades_gained": 0.0731
+      }
+    },
+    {
+      "i": 27,
+      "kind": "step",
+      "score": 0.13348301663510348,
+      "solved": false,
+      "accepted": true,
+      "best_score": 0.13348301663510348,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "CCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 125.69904291203937,
+        "c_gate_out": 50.0,
+        "reporter_conc": 49.88193447050037,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.25097,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9498
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.99592,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8008
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.99592,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8008
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 48.16006,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.632
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.14,
+        "notes": [],
+        "backend": "python",
+        "toe": "CCT",
+        "dG_toe": -4.25,
+        "dG_thr": -9.84,
+        "access": 0.949,
+        "rates": {
+          "k_toehold_unbind": 2.51816,
+          "k_toehold_bind": 5.83569e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.07741e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.8077
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.143692,
+        "min_margin": 0.8008,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.80641,
+        "leak_decades_gained": 0.0934
+      }
+    },
+    {
+      "i": 28,
+      "kind": "step",
+      "score": -288.5465961193851,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.13348301663510348,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "CCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 125.69904291203937,
+        "c_gate_out": 50.0,
+        "reporter_conc": 49.88193447050037,
+        "c_fuel": 100.0,
+        "c_threshold": 29.60312964910907
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.4347,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9131
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 48.76345,
+            "logical": 1,
+            "ok": false,
+            "margin": -8.7527
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 48.76345,
+            "logical": 1,
+            "ok": false,
+            "margin": -8.7527
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.11204,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.8224
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.136,
+        "notes": [],
+        "backend": "python",
+        "toe": "CCT",
+        "dG_toe": -4.25,
+        "dG_thr": -9.84,
+        "access": 0.949,
+        "rates": {
+          "k_toehold_unbind": 2.51816,
+          "k_toehold_bind": 5.83569e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.07741e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.8077
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.143692,
+        "min_margin": -8.7527,
+        "table": "0111",
+        "table_ok": false,
+        "feasible": false,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.80641,
+        "leak_decades_gained": 0.0934
+      }
+    },
+    {
+      "i": 29,
+      "kind": "step",
+      "score": -101.14080493029022,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.13348301663510348,
+      "seconds": 0.2,
+      "candidate": {
+        "toe": "CCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 125.69904291203937,
+        "c_gate_out": 96.18987639259892,
+        "reporter_conc": 57.73543592198494,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.48267,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9035
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.912,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.6176
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.912,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.6176
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 57.73544,
+            "logical": 1,
+            "ok": true,
+            "margin": 9.5471
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.151,
+        "notes": [],
+        "backend": "python",
+        "toe": "CCT",
+        "dG_toe": -4.25,
+        "dG_thr": -9.84,
+        "access": 0.949,
+        "rates": {
+          "k_toehold_unbind": 2.51816,
+          "k_toehold_bind": 5.83569e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.07741e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.8077
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.276608,
+        "min_margin": 0.6176,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": false,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 1.5524,
+        "leak_decades_gained": -0.191
+      }
+    },
+    {
+      "i": 30,
+      "kind": "step",
+      "score": 0.07386716947779198,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.13348301663510348,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "CCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 125.69904291203937,
+        "c_gate_out": 50.0,
+        "reporter_conc": 49.88193447050037,
+        "c_fuel": 114.68344411943926,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.27199,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9456
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.01677,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7966
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.01677,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7966
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 48.32758,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.6655
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.14,
+        "notes": [],
+        "backend": "python",
+        "toe": "CCT",
+        "dG_toe": -4.25,
+        "dG_thr": -9.84,
+        "access": 0.949,
+        "rates": {
+          "k_toehold_unbind": 2.51816,
+          "k_toehold_bind": 5.83569e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.07741e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.8077
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.164755,
+        "min_margin": 0.7966,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.92462,
+        "leak_decades_gained": 0.034
+      }
+    },
+    {
+      "i": 31,
+      "kind": "step",
+      "score": 0.10096818595175004,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.13348301663510348,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "CCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATATCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 125.69904291203937,
+        "c_gate_out": 50.0,
+        "reporter_conc": 49.88193447050037,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.26207,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9476
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.00676,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7986
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.00676,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7986
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 48.16011,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.632
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.143,
+        "notes": [],
+        "backend": "python",
+        "toe": "CCT",
+        "dG_toe": -4.25,
+        "dG_thr": -9.84,
+        "access": 0.949,
+        "rates": {
+          "k_toehold_unbind": 2.51816,
+          "k_toehold_bind": 5.83569e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.70467e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.8705
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.154824,
+        "min_margin": 0.7986,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.86889,
+        "leak_decades_gained": 0.061
+      }
+    },
+    {
+      "i": 32,
+      "kind": "step",
+      "score": 0.13348301663510348,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.13348301663510348,
+      "seconds": 0.2,
+      "candidate": {
+        "toe": "CCT",
+        "X5": "CACCTCTAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 125.69904291203937,
+        "c_gate_out": 50.0,
+        "reporter_conc": 49.88193447050037,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.25097,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9498
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.99592,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8008
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.99592,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8008
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 48.16006,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.632
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.145,
+        "notes": [],
+        "backend": "python",
+        "toe": "CCT",
+        "dG_toe": -4.25,
+        "dG_thr": -9.84,
+        "access": 0.949,
+        "rates": {
+          "k_toehold_unbind": 2.51816,
+          "k_toehold_bind": 5.83569e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.07741e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.8077
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.143692,
+        "min_margin": 0.8008,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.80641,
+        "leak_decades_gained": 0.0934
+      }
+    },
+    {
+      "i": 33,
+      "kind": "step",
+      "score": -150.82614597468034,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.13348301663510348,
+      "seconds": 0.2,
+      "candidate": {
+        "toe": "CCT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATTTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 125.69904291203937,
+        "c_gate_out": 50.0,
+        "reporter_conc": 20.40422701265982,
+        "c_fuel": 100.0,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.24892,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9502
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.99262,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8015
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.99262,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8015
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 20.40423,
+            "logical": 1,
+            "ok": true,
+            "margin": 2.0808
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.156,
+        "notes": [],
+        "backend": "python",
+        "toe": "CCT",
+        "dG_toe": -4.25,
+        "dG_thr": -9.84,
+        "access": 0.949,
+        "rates": {
+          "k_toehold_unbind": 2.51816,
+          "k_toehold_bind": 5.83569e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.07741e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.8077
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.141677,
+        "min_margin": 0.8015,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": false,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.7951,
+        "leak_decades_gained": 0.0996
+      }
+    },
+    {
+      "i": 34,
+      "kind": "step",
+      "score": 0.16113954468512387,
+      "solved": false,
+      "accepted": true,
+      "best_score": 0.16113954468512387,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "ACT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATCTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 125.69904291203937,
+        "c_gate_out": 50.0,
+        "reporter_conc": 49.88193447050037,
+        "c_fuel": 86.75109693386673,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.22246,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9555
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.82844,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8343
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.82844,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8343
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 47.10758,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.4215
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.137,
+        "notes": [],
+        "backend": "python",
+        "toe": "ACT",
+        "dG_toe": -3.05,
+        "dG_thr": -9.83,
+        "access": 0.7704,
+        "rates": {
+          "k_toehold_unbind": 19.7557,
+          "k_toehold_bind": 4.73735e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.7898e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.879
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.135347,
+        "min_margin": 0.8343,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.75958,
+        "leak_decades_gained": 0.1194
+      }
+    },
+    {
+      "i": 35,
+      "kind": "step",
+      "score": -0.007190523664862523,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.16113954468512387,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "ACT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATCTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 125.69904291203937,
+        "c_gate_out": 73.05631567708562,
+        "reporter_conc": 49.88193447050037,
+        "c_fuel": 86.75109693386673,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.32486,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.935
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 1.20893,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7582
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 1.20893,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.7582
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 49.88128,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.9763
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.145,
+        "notes": [],
+        "backend": "python",
+        "toe": "ACT",
+        "dG_toe": -3.05,
+        "dG_thr": -9.83,
+        "access": 0.7704,
+        "rates": {
+          "k_toehold_unbind": 19.7557,
+          "k_toehold_bind": 4.73735e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.7898e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.879
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.197686,
+        "min_margin": 0.7582,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 1.1094,
+        "leak_decades_gained": -0.0451
+      }
+    },
+    {
+      "i": 36,
+      "kind": "step",
+      "score": -275.87010872631254,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.16113954468512387,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "ACT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATCTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 125.69904291203937,
+        "c_gate_out": 50.0,
+        "reporter_conc": 49.88193447050037,
+        "c_fuel": 86.75109693386673,
+        "c_threshold": 40.89490018336223
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.29632,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9407
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 45.59433,
+            "logical": 1,
+            "ok": false,
+            "margin": -8.1189
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 45.59433,
+            "logical": 1,
+            "ok": false,
+            "margin": -8.1189
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 48.71581,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.7432
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.136,
+        "notes": [],
+        "backend": "python",
+        "toe": "ACT",
+        "dG_toe": -3.05,
+        "dG_thr": -9.83,
+        "access": 0.7704,
+        "rates": {
+          "k_toehold_unbind": 19.7557,
+          "k_toehold_bind": 4.73735e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.7898e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.879
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.135347,
+        "min_margin": -8.1189,
+        "table": "0111",
+        "table_ok": false,
+        "feasible": false,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.75958,
+        "leak_decades_gained": 0.1194
+      }
+    },
+    {
+      "i": 37,
+      "kind": "step",
+      "score": 0.05912195828861258,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.16113954468512387,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "ACT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATCTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 125.69904291203937,
+        "c_gate_out": 50.0,
+        "reporter_conc": 49.88193447050037,
+        "c_fuel": 109.6725168813462,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.2581,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9484
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.86382,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8272
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.86382,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8272
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 47.55855,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.5117
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.136,
+        "notes": [],
+        "backend": "python",
+        "toe": "ACT",
+        "dG_toe": -3.05,
+        "dG_thr": -9.83,
+        "access": 0.7704,
+        "rates": {
+          "k_toehold_unbind": 19.7557,
+          "k_toehold_bind": 4.73735e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.7898e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.879
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.171046,
+        "min_margin": 0.8272,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.95993,
+        "leak_decades_gained": 0.0178
+      }
+    },
+    {
+      "i": 38,
+      "kind": "step",
+      "score": -123.6162853454783,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.16113954468512387,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "AAT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCCTCAAATAACA",
+        "X22": "CAATCCCACATCTCA",
+        "X23": "CAAATCTACATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 125.69904291203937,
+        "c_gate_out": 50.0,
+        "reporter_conc": 49.88193447050037,
+        "c_fuel": 86.75109693386673,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.18339,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9633
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.37847,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9243
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.37847,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9243
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 34.00916,
+            "logical": 1,
+            "ok": true,
+            "margin": 4.8018
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.122,
+        "notes": [],
+        "backend": "python",
+        "toe": "AAT",
+        "dG_toe": -2.23,
+        "dG_thr": -9.01,
+        "access": 0.2465,
+        "rates": {
+          "k_toehold_unbind": 80.7252,
+          "k_toehold_bind": 1.51606e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 1.03655e-09
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 1.0365
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.155513,
+        "min_margin": 0.9243,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": false,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.87276,
+        "leak_decades_gained": 0.0591
+      }
+    },
+    {
+      "i": 39,
+      "kind": "step",
+      "score": 0.16033037360629118,
+      "solved": false,
+      "accepted": false,
+      "best_score": 0.16113954468512387,
+      "seconds": 0.1,
+      "candidate": {
+        "toe": "ACT",
+        "X5": "CACCACCAAACTTCA",
+        "X9": "CACCATCAAATAACA",
+        "X22": "CAATCCCACATCTCA",
+        "X23": "CAAATCTCCATCCCA",
+        "X48": "CATCACCACTATACA",
+        "c_gate_sum": 125.69904291203937,
+        "c_gate_out": 50.0,
+        "reporter_conc": 59.0713132038785,
+        "c_fuel": 86.75109693386673,
+        "c_threshold": 71.08837940332057
+      },
+      "detail": {
+        "cases": [
+          {
+            "case": "00",
+            "expect": 0,
+            "y": 0.22271,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.9555
+          },
+          {
+            "case": "01",
+            "expect": 0,
+            "y": 0.82884,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8342
+          },
+          {
+            "case": "10",
+            "expect": 0,
+            "y": 0.82884,
+            "logical": 0,
+            "ok": true,
+            "margin": 0.8342
+          },
+          {
+            "case": "11",
+            "expect": 1,
+            "y": 48.56929,
+            "logical": 1,
+            "ok": true,
+            "margin": 7.7139
+          }
+        ],
+        "run_dir": null,
+        "seconds": 0.138,
+        "notes": [],
+        "backend": "python",
+        "toe": "ACT",
+        "dG_toe": -3.05,
+        "dG_thr": -9.83,
+        "access": 0.7704,
+        "rates": {
+          "k_toehold_unbind": 19.7557,
+          "k_toehold_bind": 4.73735e-05,
+          "k_threshold": 0.00205
+        },
+        "k_leak": {
+          "fuel_gate_X23": 8.7898e-10
+        },
+        "k_leak_ratio": {
+          "fuel_gate_X23": 0.879
+        },
+        "criteria_violations": [],
+        "leak_nM": 0.135598,
+        "min_margin": 0.8342,
+        "table": "0001",
+        "table_ok": true,
+        "feasible": true,
+        "margin_floors": [
+          0.8481,
+          0.6746,
+          0.6746,
+          7.1635
+        ],
+        "leak_ratio": 0.76099,
+        "leak_decades_gained": 0.1186
+      }
+    }
+  ]
+}

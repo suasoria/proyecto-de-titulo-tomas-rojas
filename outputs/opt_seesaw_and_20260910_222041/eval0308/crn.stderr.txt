@@ -1,0 +1,2 @@
+Connection closed by wolfram.exe.
+The Wolfram Engine exited because of a license error: single machine process limit reached.

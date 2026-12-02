@@ -1,0 +1,102 @@
+{
+  "circuit": "seesaw_and",
+  "run_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\seesaw_and_20261113_115342",
+  "timestamp": "20261113_115342",
+  "mode": "truth_table",
+  "cases": [
+    {
+      "case": "00",
+      "subs": {
+        "A": "OFF",
+        "B": "OFF"
+      },
+      "expect": 0,
+      "dsd_value": 0.11103,
+      "dsd_logical": 0,
+      "dsd_ok": true,
+      "crn_output_species": "sp10",
+      "py_value": 0.11103,
+      "crn_notes": [
+        "wolframscript rc=4294967295, no trace parsed - see crn.stderr.txt"
+      ],
+      "crn_value": null,
+      "crn_logical": null,
+      "crn_ok": false
+    },
+    {
+      "case": "01",
+      "subs": {
+        "A": "OFF",
+        "B": "ON"
+      },
+      "expect": 0,
+      "dsd_value": 1.07949,
+      "dsd_logical": 0,
+      "dsd_ok": true,
+      "crn_output_species": "sp10",
+      "py_value": 1.07949,
+      "crn_notes": [
+        "wolframscript rc=4294967295, no trace parsed - see crn.stderr.txt"
+      ],
+      "crn_value": null,
+      "crn_logical": null,
+      "crn_ok": false
+    },
+    {
+      "case": "10",
+      "subs": {
+        "A": "ON",
+        "B": "OFF"
+      },
+      "expect": 0,
+      "dsd_value": 1.07949,
+      "dsd_logical": 0,
+      "dsd_ok": true,
+      "crn_output_species": "sp10",
+      "py_value": 1.07949,
+      "crn_notes": [
+        "wolframscript rc=4294967295, no trace parsed - see crn.stderr.txt"
+      ],
+      "crn_value": null,
+      "crn_logical": null,
+      "crn_ok": false
+    },
+    {
+      "case": "11",
+      "subs": {
+        "A": "ON",
+        "B": "ON"
+      },
+      "expect": 1,
+      "dsd_value": 49.79653,
+      "dsd_logical": 1,
+      "dsd_ok": true,
+      "crn_output_species": "sp10",
+      "py_value": 49.79655,
+      "crn_notes": [
+        "wolframscript rc=4294967295, no trace parsed - see crn.stderr.txt"
+      ],
+      "crn_value": null,
+      "crn_logical": null,
+      "crn_ok": false
+    }
+  ],
+  "verdict": "FAIL",
+  "description": "2-input seesaw AND gate, Qian & Winfree 2011 seesaw motif. Preamble + macros in dsd.dna are verbatim from the repo's 4-bit square-root circuit model; the top-level process is a minimal standalone AND (summation node X22, threshold 1.2x, output node X48, reporter fluor 'yout'). @@A@@ / @@B@@ are substituted with OFF or ON per case.",
+  "checks": {
+    "dsd_truth_table": {
+      "ok": true
+    },
+    "crn_truth_table": {
+      "ok": false,
+      "informational": false
+    },
+    "inprocess_vs_dsd": {
+      "ok": true,
+      "informational": true,
+      "max_abs_diff": 1.8e-05,
+      "cases": 4
+    }
+  },
+  "crn_gates": true
+}

@@ -1,0 +1,88 @@
+{
+  "timestamp": "20260910_222626",
+  "work_dir": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_222623",
+  "oracle": "seesaw_and/crn_truth_table",
+  "args": {
+    "demo": "both",
+    "max_evals": 250,
+    "seed": 2,
+    "sigma": 0.15,
+    "baseline": 40,
+    "patience": 20
+  },
+  "phases": [
+    {
+      "phase": "recover",
+      "algorithm": "hill_climb",
+      "seed": 2,
+      "evaluations": 250,
+      "seconds": 268.6,
+      "solved": true,
+      "start_score": -1000.0,
+      "start_table": null,
+      "first_solved_at": 129,
+      "best_score": 2.6009995030064945,
+      "best_table": "0001",
+      "best_min_margin": 0.3415,
+      "best": {
+        "k_toehold_bind": 0.0002970070701120785,
+        "k_toehold_unbind": 160.0622133396661,
+        "k_threshold": 0.0023213571909697465,
+        "c_gate_sum": 196.7804008665474,
+        "c_gate_out": 67.44841280798455,
+        "reporter_conc": 111.47089875017498,
+        "c_fuel": 24.488563996098748,
+        "c_threshold": 91.68866811572468
+      },
+      "trajectory_file": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_222623\\trajectory_recover.json"
+    },
+    {
+      "phase": "discover",
+      "algorithm": "anneal",
+      "seed": 2,
+      "evaluations": 250,
+      "seconds": 320.6,
+      "solved": true,
+      "start_score": -107.35143541750811,
+      "start_table": "1111",
+      "first_solved_at": 28,
+      "best_score": 3.5420712892747335,
+      "best_table": "0001",
+      "best_min_margin": 0.7522,
+      "best": {
+        "k_toehold_bind": 5e-07,
+        "k_toehold_unbind": 0.46327933532890303,
+        "k_threshold": 0.2,
+        "c_gate_sum": 237.08482759138985,
+        "c_gate_out": 250.0,
+        "reporter_conc": 218.62670713018304,
+        "c_fuel": 243.31915659067369,
+        "c_threshold": 34.41957715010345
+      },
+      "trajectory_file": "C:\\Users\\Tom\\Documents\\ClaudeAccesible\\outputs\\opt_seesaw_and_20260910_222623\\trajectory_discover.json"
+    }
+  ],
+  "reference_stock": {
+    "score": -1000.0,
+    "solved": false,
+    "table": null,
+    "min_margin": null,
+    "candidate": {
+      "k_toehold_bind": 5e-05,
+      "k_toehold_unbind": 26.0,
+      "k_threshold": 0.00205,
+      "c_gate_sum": 100.0,
+      "c_gate_out": 50.0,
+      "reporter_conc": 75.0,
+      "c_fuel": 100.0,
+      "c_threshold": 60.0
+    }
+  },
+  "baseline": {
+    "n": 40,
+    "hits": 0,
+    "hit_rate": 0.0,
+    "best_min_margin": null
+  },
+  "verdict": "PASS"
+}
